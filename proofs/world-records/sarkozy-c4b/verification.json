@@ -1,0 +1,52 @@
+{
+  "alpha": "0.7580758319355759",
+  "component_count": 9,
+  "prime_ordered_pairs_checked": 244,
+  "crt_prime_factors": [
+    2,
+    3,
+    5,
+    7,
+    11,
+    19,
+    23,
+    31,
+    43,
+    59,
+    103
+  ],
+  "prime_reward_sum_lower": "0.50853765828776438369596681460615154",
+  "total_contribution_surplus_lower": "1.6774734869596681460615154416424712E-10",
+  "component_reports": [
+    {
+      "vertices": 4913,
+      "directed_edges": 6031254,
+      "exact_max_path_numerator": 99999974386028,
+      "width_denominator": 99999974386028,
+      "power": "0.026498323395889735",
+      "alpha": "0.7580758319355759",
+      "certified_log_moment_margin_greater_than": "6.92078445932142321689462759508271225801957476E-12",
+      "seconds": 12.484
+    },
+    {
+      "vertices": 3645,
+      "directed_edges": 2702580,
+      "largest_endpoint_numerator": 9999999218567850,
+      "width_denominator": 9999999218567850,
+      "power": "0.068115058776397105",
+      "alpha": "0.7580758319355759",
+      "certified_log_moment_margin_greater_than": "5.92833625876676103392191094710850090740593881E-12",
+      "seconds": 0.641
+    },
+    {
+      "states": 31,
+      "branches": 122,
+      "geometry_comparisons": 380,
+      "min_row_surplus_lower": "6.6968006858918336E-13",
+      "log_growth_surplus_lower": "3.274687589670077968476430159E-13",
+      "initialization_c": "28554247536400/80381931348609",
+      "depth_margin_lower": "32746873.70341512997777901512"
+    }
+  ],
+  "conclusion": "D(N) >= N^(0.7580758319355759 - o(1)) for all sufficiently large N"
+}

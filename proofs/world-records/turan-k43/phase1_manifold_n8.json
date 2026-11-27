@@ -1,0 +1,503 @@
+{
+  "M8_hered_170_count": 649,
+  "M8_hered_171_count": 651,
+  "M8_S2_40_count": 649,
+  "M8_S2_disc_31_count": 649,
+  "M8_S2_cont_9_count": 649,
+  "fdf_cont_linear_p_1over2_count": 649,
+  "M8_enriched_count": 649,
+  "new_models_in_enriched_beyond_S2_40": 0,
+  "hered_170_minus_S2_40_count": 0,
+  "hered_171_minus_hered_170_count": 2,
+  "exact_Q_rank_S2_40": 32,
+  "exact_Q_rank_S2_disc_31": 28,
+  "exact_Q_rank_S2_cont_9": 8,
+  "exact_Q_rank_enriched": 32,
+  "num_enriched_constructions": 54,
+  "rank_law_2_pow_N_minus_3_prediction": 32,
+  "rank_law_holds_on_S2_40": true,
+  "rank_law_holds_on_enriched": true,
+  "top35_centered_sv_enriched": [
+    0.45803837872121256,
+    0.10379987397612962,
+    0.08528548108385482,
+    0.03245214214300532,
+    0.025513546481971495,
+    0.01668805704374774,
+    0.014340289910307242,
+    0.00760645094508205,
+    0.003943562111121123,
+    0.00330946457448193,
+    0.002554311732040128,
+    0.0023287729456077425,
+    0.0017813619237289741,
+    0.001376452159919823,
+    0.0009286163714090563,
+    0.0006317943477490056,
+    0.0005030426755333208,
+    0.0003543471911013472,
+    0.00026700083246720545,
+    0.0002319154799403835,
+    0.00021508553116581858,
+    0.00019315707309614427,
+    0.0001676036644455061,
+    0.00015298016790816837,
+    0.00013554161243771467,
+    0.00010993576121634466,
+    8.286759392747467e-05,
+    6.131074428802673e-05,
+    5.546299931045715e-05,
+    3.5748428108637066e-05,
+    2.895513656030403e-05,
+    1.8322074337366768e-16,
+    8.823664263955194e-17,
+    2.3160769016420863e-17,
+    1.727182036870995e-17
+  ],
+  "edge_range_hered_171": [
+    0,
+    36
+  ],
+  "edge_range_S2_40": [
+    0,
+    36
+  ],
+  "constructions_S2_40": [
+    {
+      "name": "turan_1941",
+      "family": "turan_1941",
+      "kind": "discrete_blowup",
+      "supp7": 10,
+      "supp8": 13,
+      "elapsed_sec": 0.02
+    },
+    {
+      "name": "kostochka_k6_t_1over2",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.027
+    },
+    {
+      "name": "kostochka_k6_t_1over3",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.026
+    },
+    {
+      "name": "kostochka_k6_t_1over4",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.027
+    },
+    {
+      "name": "kostochka_k6_t_1over5",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.027
+    },
+    {
+      "name": "kostochka_k6_t_2over5",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.027
+    },
+    {
+      "name": "kostochka_k6_t_1over6",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.027
+    },
+    {
+      "name": "kostochka_k6_t_2over7",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 65,
+      "supp8": 133,
+      "elapsed_sec": 0.027
+    },
+    {
+      "name": "kostochka_k9_stair3_unif",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.048
+    },
+    {
+      "name": "kostochka_k9_stair3_w_1_2_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.046
+    },
+    {
+      "name": "kostochka_k9_stair3_w_1_1_2",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.047
+    },
+    {
+      "name": "kostochka_k9_stair3_w_2_1_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.048
+    },
+    {
+      "name": "kostochka_k9_stair3_w_1_2_3",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.046
+    },
+    {
+      "name": "kostochka_k9_stair3_w_3_2_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.047
+    },
+    {
+      "name": "kostochka_k9_stair3_w_1_3_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 129,
+      "supp8": 359,
+      "elapsed_sec": 0.047
+    },
+    {
+      "name": "kostochka_k12_stair4_unif",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 163,
+      "supp8": 550,
+      "elapsed_sec": 0.079
+    },
+    {
+      "name": "kostochka_k12_stair4_w_1_2_2_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 163,
+      "supp8": 550,
+      "elapsed_sec": 0.078
+    },
+    {
+      "name": "kostochka_k12_stair4_w_1_1_2_4",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 163,
+      "supp8": 550,
+      "elapsed_sec": 0.077
+    },
+    {
+      "name": "kostochka_k12_stair4_w_4_2_1_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 163,
+      "supp8": 550,
+      "elapsed_sec": 0.077
+    },
+    {
+      "name": "kostochka_k12_stair4_w_1_3_1_3",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 163,
+      "supp8": 550,
+      "elapsed_sec": 0.08
+    },
+    {
+      "name": "kostochka_k15_stair5_unif",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.138
+    },
+    {
+      "name": "kostochka_k15_stair5_w_1_2_3_2_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.142
+    },
+    {
+      "name": "kostochka_k15_stair5_w_3_1_1_1_3",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.138
+    },
+    {
+      "name": "kostochka_k15_stair5_w_1_1_4_1_1",
+      "family": "kostochka_1982",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.137
+    },
+    {
+      "name": "kostochka_k18_stair6_unif",
+      "family": "fon_der_flaass_1988",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.283
+    },
+    {
+      "name": "kostochka_k18_stair6_arith",
+      "family": "fon_der_flaass_1988",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.297
+    },
+    {
+      "name": "kostochka_k18_stair6_alt_1_5",
+      "family": "fon_der_flaass_1988",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.283
+    },
+    {
+      "name": "kostochka_k18_stair6_u_shape",
+      "family": "fon_der_flaass_1988",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.289
+    },
+    {
+      "name": "kostochka_k21_stair7_unif",
+      "family": "fon_der_flaass_1988",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.663
+    },
+    {
+      "name": "frohmader_nested_k12_alt",
+      "family": "frohmader_2008",
+      "kind": "discrete_blowup",
+      "supp7": 163,
+      "supp8": 550,
+      "elapsed_sec": 0.122
+    },
+    {
+      "name": "frohmader_nested_k15_alt",
+      "family": "frohmader_2008",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.212
+    },
+    {
+      "name": "fdf_cont_linear_p_1over2",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.357
+    },
+    {
+      "name": "fdf_cont_bent_p_1over3",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.359
+    },
+    {
+      "name": "fdf_cont_bent_p_1over4",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.357
+    },
+    {
+      "name": "fdf_cont_bent_p_2over5",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.354
+    },
+    {
+      "name": "fdf_cont_bent_p_1over5",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.355
+    },
+    {
+      "name": "fdf_hybrid_cw1_cont2",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.644
+    },
+    {
+      "name": "fdf_hybrid_cw2_cont2",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.653
+    },
+    {
+      "name": "fdf_hybrid_cw1_ccw1_cont2",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.956
+    },
+    {
+      "name": "fdf_hybrid_cw1_bent_1_2",
+      "family": "fon_der_flaass_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.647
+    }
+  ],
+  "constructions_extra": [
+    {
+      "name": "extra_stair5_w_1_3_2_1_3",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.143
+    },
+    {
+      "name": "extra_stair5_w_4_1_2_1_1",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 634,
+      "elapsed_sec": 0.14
+    },
+    {
+      "name": "extra_stair6_w_1_2_4_3_1_2",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.282
+    },
+    {
+      "name": "extra_stair6_w_5_1_1_2_3_1",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.285
+    },
+    {
+      "name": "extra_stair6_w_1_4_1_1_4_1",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.282
+    },
+    {
+      "name": "extra_stair7_w_1_2_3_4_3_2_1",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.63
+    },
+    {
+      "name": "extra_stair7_w_3_1_2_1_2_1_3",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.635
+    },
+    {
+      "name": "extra_stair7_w_1_1_1_5_1_1_1",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.646
+    },
+    {
+      "name": "extra_stair8_unif",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 1.388
+    },
+    {
+      "name": "extra_stair8_w_1_2_1_3_3_1_2_1",
+      "family": "extra_fdf_probe",
+      "kind": "discrete_blowup",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 1.398
+    },
+    {
+      "name": "extra_cont_bent_p_3over7",
+      "family": "extra_fdf_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.362
+    },
+    {
+      "name": "extra_cont_bent_p_1over6",
+      "family": "extra_fdf_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.361
+    },
+    {
+      "name": "extra_hybrid_cw1_ccw2_cont2",
+      "family": "extra_fdf_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.947
+    },
+    {
+      "name": "extra_hybrid_cw2_ccw1_bent12",
+      "family": "extra_fdf_continuous",
+      "kind": "continuous_3graphon",
+      "supp7": 170,
+      "supp8": 649,
+      "elapsed_sec": 0.968
+    }
+  ],
+  "elapsed_sec": 23.24,
+  "peak_ram_mb": 48.1
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these formally verified proofs, certificates, or notes, please cite this repository."
+title: "nütz / math: Formally Verified Mathematical Bounds, Certificates, and Lean 4 Proofs"
+type: software
+authors:
+  - name: "cybergenesis621"
+    alias: "cybergenesis621"
+repository-code: "https://github.com/cybergenesis621/math"
+date-released: "2026-11-27"
+license: Apache-2.0
+keywords:
+  - lean4
+  - formal-verification
+  - algebraic-complexity
+  - ramsey-multiplicity
+  - sidon-sets
+  - furstenberg-sarkozy
+  - turan-hypergraphs
+  - permutation-codes
+  - harmonic-analysis
+  - number-theory

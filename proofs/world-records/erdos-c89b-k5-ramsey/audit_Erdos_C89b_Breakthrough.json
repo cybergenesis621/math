@@ -1,0 +1,19 @@
+{
+  "module": "Erdos_C89b_Breakthrough",
+  "relative_path": "proofs/world-records/erdos-c89b-k5-ramsey/Erdos_C89b_Breakthrough.lean",
+  "src_sha256": "21ecda32282b9c6766e4be6485ba81c1971f3629564c65808444fc886b6f4385",
+  "compile_sec": 110.661,
+  "source_hygiene_ok": true,
+  "kernel1_cpp_replay_ok": true,
+  "kernel1_replayed_constants": 1137,
+  "kernel1_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "kernel1_status": "verified",
+  "kernel2_lean_stdin_ok": true,
+  "kernel2_bad_axioms": [],
+  "kernel2_output": "ErdosC89b.erdos_1962_k5_ramsey_multiplicity_new_world_record : \u2200 (N : Nat),\n  5 \u2264 N \u2192\n    \u2203 c,\n      (\u2200 (i j : Fin N), c i j = c j i) \u2227\n        38208246329257435856896 * ErdosC89b.monoK5Count N c \u2264 62996970773869175491 * ErdosC89b.choose5 N\n'ErdosC89b.erdos_1962_k5_ramsey_multiplicity_new_world_record' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nErdosC89b.beats_live_nov2026_world_record_Pin2026r4 : 62996970773869175491 * 9131939205947984819238469632 <\n  15058298592194934908767847 * 38208246329257435856896\n'ErdosC89b.beats_live_nov2026_world_record_Pin2026r4' does not depend on any axioms\nErdosC89b.erdos_1962_k5_ramsey_multiplicity_decimal_bound : \u2200 (N : Nat),\n  5 \u2264 N \u2192\n    \u2203 c, (\u2200 (i j : Fin N), c i j = c j i) \u2227 1000000000000 * ErdosC89b.monoK5Count N c < 1648779435 * ErdosC89b.choose5 N\n'ErdosC89b.erdos_1962_k5_ramsey_multiplicity_decimal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\nErdosC89b.choose5_formula : \u2200 (N : Nat), 120 * ErdosC89b.choose5 N = N * (N - 1) * (N - 2) * (N - 3) * (N - 4)\n'ErdosC89b.choose5_formula' depends on axioms: [propext, Quot.sound]",
+  "dual_kernel_pass": true
+}
