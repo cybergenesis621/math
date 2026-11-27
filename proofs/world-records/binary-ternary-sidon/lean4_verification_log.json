@@ -1,0 +1,231 @@
+{
+  "elapsed_s": 119.69,
+  "peak_ram_mb": 22.04,
+  "total_certificates": 7,
+  "all_passed": true,
+  "all_clean_axioms": true,
+  "certificates": {
+    "F2_17_K288": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_17_K288.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 8.75,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
+      "dim": 17,
+      "size": 288,
+      "world_record_2026": 279,
+      "margin": 9,
+      "independent_o_k2": {
+        "valid": true,
+        "dim": 17,
+        "size": 288,
+        "exact_pairs_checked": 41328,
+        "verifier_output": "INDEP_RUST_EXACT_OK dim=17 size=288 pairs=41328",
+        "elapsed_s": 0.008
+      }
+    },
+    "F3_9_K92": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F3_9_K92_R2.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 42.57,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_is_sidon' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_negative_control_rejects_corrupted' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_is_sidon' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_negative_control_rejects_corrupted' depends on axioms: [propext]"
+      ],
+      "mode": "direct_exhaustive_raw_F3_Sort_by_decide",
+      "dim": 9,
+      "size": 92,
+      "world_record_2026": 91,
+      "margin": 1
+    },
+    "F2_17_K288_direct": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_17_K288_Direct.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 19.27,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_is_sidon' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_is_sidon' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted' depends on axioms: [propext]"
+      ],
+      "mode": "direct_exhaustive_raw_NatMask_by_decide",
+      "dim": 17,
+      "size": 288,
+      "world_record_2026": 279,
+      "margin": 9,
+      "independent_o_k2": {
+        "valid": true,
+        "dim": 17,
+        "size": 288,
+        "exact_pairs_checked": 41328,
+        "verifier_output": "INDEP_RUST_EXACT_OK dim=17 size=288 pairs=41328",
+        "elapsed_s": 0.014
+      }
+    },
+    "F2_19_K555": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_19_K555.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 13.63,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
+      "dim": 19,
+      "size": 555,
+      "world_record_2026": 552,
+      "margin": 3,
+      "independent_o_k2": {
+        "valid": true,
+        "dim": 19,
+        "size": 555,
+        "exact_pairs_checked": 153735,
+        "verifier_output": "INDEP_RUST_EXACT_OK dim=19 size=555 pairs=153735",
+        "elapsed_s": 0.018
+      }
+    },
+    "F2_21_K1078": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_21_K1078.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 26.92,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
+      "dim": 21,
+      "size": 1078,
+      "world_record_2026": 1069,
+      "margin": 9,
+      "independent_o_k2": {
+        "valid": true,
+        "dim": 21,
+        "size": 1078,
+        "exact_pairs_checked": 580503,
+        "verifier_output": "INDEP_RUST_EXACT_OK dim=21 size=1078 pairs=580503",
+        "elapsed_s": 0.02
+      }
+    },
+    "F2_23_K2119": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_23_K2119.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 55.01,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
+      "dim": 23,
+      "size": 2119,
+      "world_record_2026": 2112,
+      "margin": 7,
+      "independent_o_k2": {
+        "valid": true,
+        "dim": 23,
+        "size": 2119,
+        "exact_pairs_checked": 2244021,
+        "verifier_output": "INDEP_RUST_EXACT_OK dim=23 size=2119 pairs=2244021",
+        "elapsed_s": 0.021
+      }
+    },
+    "F2_25_K4188": {
+      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_25_K4188.lean",
+      "returncode": 0,
+      "passed": true,
+      "elapsed_s": 119.5,
+      "axioms": [
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "clean_axioms_only": true,
+      "stdout_tail": [
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_card' does not depend on any axioms",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_gold_apn_and_trace' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_internal' depends on axioms: [propext]",
+        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_cross_slice' depends on axioms: [propext]"
+      ],
+      "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
+      "dim": 25,
+      "size": 4188,
+      "world_record_2026": 4187,
+      "margin": 1,
+      "independent_o_k2": {
+        "valid": true,
+        "dim": 25,
+        "size": 4188,
+        "exact_pairs_checked": 8767578,
+        "verifier_output": "INDEP_RUST_EXACT_OK dim=25 size=4188 pairs=8767578",
+        "elapsed_s": 0.033
+      }
+    }
+  }
+}

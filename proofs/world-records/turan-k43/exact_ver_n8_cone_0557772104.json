@@ -1,0 +1,17 @@
+{
+  "L8_denom": "7741440000000000000",
+  "target_T8": "4317959280369195520",
+  "nnz_delta7_on_1295600": 5,
+  "B7_cone_size": 55,
+  "total_raw_ext": 24128927,
+  "pruned_edge": 496109,
+  "pruned_step": 23632716,
+  "exact_n8_evals": 102,
+  "cone_ineq_sanity_assertions_passed": 102,
+  "violations_gt_target_T8": 0,
+  "max_evaluated_C8": "4317959278820370600",
+  "max_evaluated_g8_code": "66123850044482064",
+  "certified_C8": "4317959280369195520",
+  "certified_U8_float": 0.557772104462373,
+  "elapsed_sec": 20.453
+}
