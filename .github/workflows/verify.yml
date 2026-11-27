@@ -39,7 +39,7 @@ jobs:
         run: |
           for f in proofs/world-records/binary-ternary-sidon/*.lean; do
             echo "=== Compiling $f ==="
-            lean --threads=4 --memory=4096 "$f"
+            lean --threads=1 --memory=8192 "$f"
           done
       - name: Verify Rodl (1986) & OeisA86766 Pure-Init Proofs
         run: |
