@@ -12,14 +12,20 @@ concurrency:
 
 jobs:
   hygiene-and-certs:
-    name: Hygiene & Exact Certificate Audit
+    name: Hygiene, Sidon Codes & Exact Turan N=7 (All 1,295,600 7-Graphs)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Static Lean 4 Hygiene Audit (0 sorry/admit/native_decide/custom axiom)
         run: python3 verify/lean_hygiene_audit.py --root .
-      - name: Turan K4^(3) N=7 & N=8 Exact Certificate Structural Audit
+      - name: Exhaustive Raw Verification of All 6 Sidon Sets (11.79M XORs + 4,278 F_3^9 Sums) & 10 Linear Code Ranks
+        run: python3 verify/verify_sidon_codes.py
+      - name: Turan K4^(3) N=7 & N=8 Exact Rational & Structural Certificate Audit
         run: python3 verify/verify_turan_n7_cert.py
+      - name: Exhaustive Zero-Table Exact __int128 Verification of Turan pi(K_4^(3)) <= 0.5577721167 (All 1,295,600 K_4^(3)-Free 7-Graphs)
+        run: |
+          gcc -O3 -std=c99 -Wall -Wextra verify/verify_turan_n7_all_models.c -o verify_turan_n7
+          ./verify_turan_n7 proofs/world-records/turan-k43/turan_k43_n7_0557772_cert.json
 
   lean-standalone-records:
     name: Lean 4.33.1 Pure-Init Standalone Records
