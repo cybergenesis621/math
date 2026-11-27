@@ -1,8 +1,27 @@
 # math (`nütz` / `@cybergenesis621`)
 
+[![Verify Lean 4 Proofs & Certificates](https://github.com/cybergenesis621/math/actions/workflows/verify.yml/badge.svg)](https://github.com/cybergenesis621/math/actions/workflows/verify.yml)
+
 Formally verified Lean 4 proofs, exact rational and integer certificates, mathematical preprints/notes, and standalone verification scripts produced with **nütz** under [`@cybergenesis621`](https://github.com/cybergenesis621).
 
+Every Pure-Init headline proof — including **$R_{\mathbb{F}_3}(\langle 3, 3, 3 \rangle) \ge 20$ (`175/175` modules)**, **$C_{89b} < 0.001648779435$**, **all 7 binary/ternary Sidon set proofs (`[propext]` only)**, **$A_C(6, 3) \le 37$ (`105/105` modules)**, **Turán $N=5$ & Rödl (1986)**, **5-vertex tournaments ($N=6$)**, and **reduced-round SHA-256** — is **independently compiled and axiom-audited from scratch on GitHub Actions' public cloud runners** (`.github/workflows/verify.yml`) using official `leanprover/lean4:v4.33.1`.
+
 Every Lean 4 file in this repository and in [Release `v1.0`](https://github.com/cybergenesis621/math/releases/tag/v1.0) compiles with **zero `sorry`**, **zero `admit`**, **zero `native_decide`**, and **standard Lean axioms only** (`propext`, `Classical.choice`, `Quot.sound` — and `[propext]` only for all 7 binary/ternary Sidon proofs). Exact verification scope, non-Lean exact-arithmetic layers, concurrent independent work, and open gaps are documented plainly alongside every entry.
+
+---
+
+## About `nütz` & Discovery Workflow
+
+**`nütz`** is a private, Lean-4-grounded mathematical discovery and formal-verification workflow developed and directed by [`@cybergenesis621`](https://github.com/cybergenesis621). This repository intentionally publishes **only** the resulting standalone mathematical artifacts (Lean 4 proofs, exact integer/rational certificates, papers, and pure-stdlib verifiers) — never the private search engine itself.
+
+At a high level, every result in this repository is produced by the same four-stage closed loop:
+
+1. **Conjecture & Obstruction Discovery:** Given an open mathematical target or extremal constant, `nütz` combines language-model mathematical reasoning with exact computational exploration (exact integer linear/semidefinite relaxations, SAT/combinatorial search, and algebraic structure detection) to propose candidate constructions, dual certificates, or structural decompositions.
+2. **Exact Computational Falsification & Zero-Float Rounding:** Floating-point heuristics and false lemmas are discarded immediately via exact counterexample checks. Surviving candidates are rounded into exact rational or integer certificates (e.g., exact $LDL^T$ PSD factorizations, Kronecker-packed integer tables, or explicit finite witnesses) checked in zero-float arithmetic.
+3. **Trusted-Kernel Formalization in Lean 4:** Where feasible, the argument and certificate are compiled into standalone Lean 4 (`v4.33.1`) proofs verified strictly by Lean's kernel — preferring zero-Mathlib Pure `Init` proofs whenever possible, with zero `sorry`, zero `admit`, zero `native_decide`, and standard axioms only.
+4. **Reusable Verified Library Accumulation (No Weight Updates):** Verified proof patterns, algebraic kernels, and exact-certification schemas are retained as modular software components that accelerate subsequent targets, without modifying underlying model weights.
+
+Because every proof is checked independently by Lean 4's trusted kernel (and re-executed from scratch on GitHub Actions' public runners above), **trusting any theorem in this repository requires trusting only Lean 4's kernel — never `nütz` itself.**
 
 ---
 

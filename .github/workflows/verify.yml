@@ -1,0 +1,118 @@
+name: Verify Lean 4 Proofs & Certificates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  hygiene-and-certs:
+    name: Hygiene & Exact Certificate Audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Static Lean 4 Hygiene Audit (0 sorry/admit/native_decide/custom axiom)
+        run: python3 verify/lean_hygiene_audit.py --root .
+      - name: Turan K4^(3) N=7 & N=8 Exact Certificate Structural Audit
+        run: python3 verify/verify_turan_n7_cert.py
+
+  lean-standalone-records:
+    name: Lean 4.33.1 Pure-Init Standalone Records
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.33.1 (zero Mathlib)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.33.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Verify Lean version
+        run: lean --version
+      - name: Verify C_89b (K_5 Ramsey multiplicity < 0.001648779435)
+        run: |
+          lean --threads=4 --memory=4096 proofs/world-records/erdos-c89b-k5-ramsey/Erdos_C89b_Breakthrough.lean
+      - name: Verify all 7 Binary & Ternary Sidon Sets ([propext] only)
+        run: |
+          for f in proofs/world-records/binary-ternary-sidon/*.lean; do
+            echo "=== Compiling $f ==="
+            lean --threads=4 --memory=4096 "$f"
+          done
+      - name: Verify Rodl (1986) & OeisA86766 Pure-Init Proofs
+        run: |
+          lean --threads=4 --memory=4096 proofs/world-records/turan-k43/TuranK43_Stability_Rodl1986.lean
+          lean --threads=4 --memory=4096 proofs/open-conjectures/OeisA86766.conjecture2_pure_init.lean
+      - name: Verify Reduced-Round SHA-256 & ARX Bounds ([propext, Quot.sound] only)
+        run: |
+          python3 verify/compile_dag.py \
+            --src-root proofs/world-records/sha256-arx-bounds \
+            --root-module GodelAscension.SHA256_ReducedAttacks \
+            --root-module GodelAscension.SHA256_ProvableBounds \
+            --theorem GodelAscension.SHA256.ReducedAttacks.sha256_full_collision_R21_std_iv \
+            --theorem GodelAscension.SHA256.ReducedAttacks.sha256_sfs_collision_R24 \
+            --theorem GodelAscension.SHA256.ProvableBounds.subadditive_round_bound \
+            --allowed-axioms "propext,Quot.sound" \
+            --jobs 2 --threads 2 --memory 4096
+      - name: Verify Turan K4^(3) Kernel & N=5 (<= 19/32)
+        run: |
+          python3 verify/compile_dag.py \
+            --src-root proofs/world-records/turan-k43/lean \
+            --root-module GodelAscension.TuranK43_N5_19over32 \
+            --theorem GodelAscension.TuranK43_N5_19over32.turanK43_n5_19over32_bound \
+            --theorem GodelAscension.TuranK43_N5_19over32.turanK43_n5_19over32_finite_hyper3_bound \
+            --jobs 2 --threads 2 --memory 4096
+      - name: Verify 5-Vertex Tournament Inducibility N=6 Proofs (T5=5/16, T9=15/128, etc.)
+        run: |
+          python3 verify/compile_dag.py \
+            --src-root proofs/world-records/tournament-inducibility/lean \
+            --root-module GodelAscension.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6 \
+            --root-module GodelAscension.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6 \
+            --root-module GodelAscension.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6 \
+            --root-module GodelAscension.FlagSDP_R2_Tourn5_T9_15over128_N6 \
+            --root-module GodelAscension.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6 \
+            --root-module GodelAscension.FlagSDP_R2_K4Minus3Graph_N6 \
+            --jobs 4 --threads 1 --memory 4096
+
+  lean-cayley-ac63:
+    name: Lean 4.33.1 Cayley A_C(6,3) <= 37 (105/105 Modules)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.33.1 (zero Mathlib)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.33.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile & Audit all 105 Pure-Init Modules for A_C(6,3) <= 37
+        run: |
+          python3 verify/compile_dag.py \
+            --src-root proofs/world-records/permutation-codes/Cayley_AC_6_3 \
+            --root-module GodelAscension.Cayley_AC_6_3_EndToEnd \
+            --theorem GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end \
+            --theorem GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid \
+            --jobs 4 --threads 1 --memory 4096
+
+  lean-f3-rank333-ge20:
+    name: Lean 4.33.1 R_{F_3}(<3,3,3>) >= 20 (175/175 Modules)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.33.1 (zero Mathlib)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.33.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Download Complete 175-Module Pure-Init Archive from Release v1.0
+        run: |
+          curl -sSfL -o F3_Rank333.tar.gz \
+            https://github.com/cybergenesis621/math/releases/download/v1.0/F3_Rank333_GE20_ZeroHyp_165modules.tar.gz
+          tar -xzf F3_Rank333.tar.gz
+      - name: Compile & Audit all 175 Pure-Init Modules from Scratch
+        run: |
+          python3 verify/compile_dag.py \
+            --src-root F3_Rank333_GE20_ZeroHyp_165modules \
+            --root-module GodelFMM.F3_Rank333_GE20_ZeroHyp \
+            --theorem GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP \
+            --theorem GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP \
+            --jobs 4 --threads 1 --memory 4096
