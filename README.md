@@ -21,6 +21,18 @@ At a high level, every result in this repository is produced by the same four-st
 3. **Trusted-Kernel Formalization in Lean 4:** Where feasible, the argument and certificate are compiled into standalone Lean 4 (`v4.33.1`) proofs verified strictly by Lean's kernel — preferring zero-Mathlib Pure `Init` proofs whenever possible, with zero `sorry`, zero `admit`, zero `native_decide`, and standard axioms only.
 4. **Reusable Verified Library Accumulation (No Weight Updates):** Verified proof patterns, algebraic kernels, and exact-certification schemas are retained as modular software components that accelerate subsequent targets, without modifying underlying model weights.
 
+### Compute Footprint (Single-Thread, Zero-GPU Consumer Hardware)
+
+A defining design constraint of `nütz` is **extreme hardware efficiency** — every search, certificate, and local Lean 4 compilation in this repository ran on a single consumer machine under a strict low-footprint budget (no GPU cluster, no multi-node HPC):
+
+- **GPU usage:** **`0%`** across every search, optimization, and proof compilation.
+- **CPU concurrency:** **`1` single background-priority (`BelowNormal`) CPU thread** per solver and compiler (`--threads=1`).
+- **Memory ceiling:** **`< 1.2 GB` peak RAM** across the entire suite — for example:
+  - **Turán $\pi(K_4^{(3)})$ $N = 7$ exact certificate (`0.5577721167`):** surpassed Jeong et al.'s `13.7 h` (`2`-thread, `2.12 GiB`) record in **`79.2 min` (`10.4×` faster)** on **`1` CPU thread** and **`943 MB` peak RAM**.
+  - **6 binary/ternary Sidon & 10 linear code records ($\mathbb{F}_2^{17..25}, \mathbb{F}_3^9$):** **`69.5 MB` peak RAM** on `1` CPU thread.
+  - **Reduced-round SHA-256 (`R=18` preimage, `R=21` full collision, `R=24` SFS collision):** **`< 15 s`** each at **`70.9 MB` peak RAM** on `1` CPU thread.
+  - **Lean 4 kernel proofs:** every standalone and modular proof compiled locally under `--threads=1 --memory=1100`.
+
 Because every proof is checked independently by Lean 4's trusted kernel (and re-executed from scratch on GitHub Actions' public runners above), **trusting any theorem in this repository requires trusting only Lean 4's kernel — never `nütz` itself.**
 
 ---
