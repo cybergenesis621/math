@@ -1,9 +1,9 @@
 {
-  "module": "GodelFMM.F3_Rank333_GE20_ZeroHyp",
+  "module": "Nutz.F3_Rank333_GE20_ZeroHyp",
   "relative_path": "proofs/world-records/algebraic-complexity/F3_Rank333_GE20_ZeroHyp.lean",
   "expected_theorems": [
-    "GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP",
-    "GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP"
+    "Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP",
+    "Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP"
   ],
   "compile_sec": 0.534,
   "total_sec": 4.003,
@@ -12,16 +12,16 @@
     "lines": 54,
     "bytes": 2006,
     "imports": [
-      "import GodelFMM.F3_Rank333_GE20_Unconditional",
-      "import GodelFMM.F3_D7_G718",
-      "import GodelFMM.F3_D7_G720",
-      "import GodelFMM.F3_D7_G722",
-      "import GodelFMM.F3_D7_G723",
-      "import GodelFMM.F3_D7_G724",
-      "import GodelFMM.F3_D7_G726",
-      "import GodelFMM.F3_D7_G727",
-      "import GodelFMM.F3_D7_G730",
-      "import GodelFMM.F3_D7_G731"
+      "import Nutz.F3_Rank333_GE20_Unconditional",
+      "import Nutz.F3_D7_G718",
+      "import Nutz.F3_D7_G720",
+      "import Nutz.F3_D7_G722",
+      "import Nutz.F3_D7_G723",
+      "import Nutz.F3_D7_G724",
+      "import Nutz.F3_D7_G726",
+      "import Nutz.F3_D7_G727",
+      "import Nutz.F3_D7_G730",
+      "import Nutz.F3_D7_G731"
     ],
     "zero_sorry": true,
     "zero_native_decide": true,
@@ -30,7 +30,7 @@
     "all_hygiene_clean": true
   },
   "audit": {
-    "module": "GodelFMM.F3_Rank333_GE20_ZeroHyp",
+    "module": "Nutz.F3_Rank333_GE20_ZeroHyp",
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 2,
     "kernel1_axioms": [
@@ -41,7 +41,7 @@
     "kernel1_status": "verified",
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
-    "kernel2_output": "GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP : \u00acGodelFMM.F3Substitution.HasBilinearRankLe\n    GodelFMM.F3_Rank333_GE20.fullM3 19\n'GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nGodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP : \u00acGodelFMM.F3Substitution.HasBilinearRankLe\n      GodelFMM.F3_Rank333_GE20.fullM3 19 \u2227\n  GodelFMM.F3Substitution.HasBilinearRankLe GodelFMM.F3_Rank333_GE20.fullM3 23\n'GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
+    "kernel2_output": "Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP : \u00acNutz.F3Substitution.HasBilinearRankLe\n    Nutz.F3_Rank333_GE20.fullM3 19\n'Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nNutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP : \u00acNutz.F3Substitution.HasBilinearRankLe\n      Nutz.F3_Rank333_GE20.fullM3 19 \u2227\n  Nutz.F3Substitution.HasBilinearRankLe Nutz.F3_Rank333_GE20.fullM3 23\n'Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]"
   },
   "original_dag_src_sha256": "10e341f1a223543dcca8ef748ba3227dd56c4e82a243c22d293c6d8b5e86a495"
 }

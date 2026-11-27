@@ -97,7 +97,7 @@ def classify_lean_file(path: Path) -> str:
     ]
     if not imports:
         return "pure_init"
-    if any("GodelFMM." in imp for imp in imports):
+    if any("Nutz." in imp for imp in imports):
         return "dag_entry"
     if any("Erdos36Lower." in imp for imp in imports):
         return "erdos36_lower_entry"

@@ -1,9 +1,9 @@
 {
   "headline": "100% ZERO-HYPOTHESIS Pure Lean 4 Init Proof of R_{F_3}(<3, 3, 3>) >= 20 (and 20 <= R_{F_3}(<3, 3, 3>) <= 23)",
-  "flagship_module": "GodelFMM.F3_Rank333_GE20_ZeroHyp",
+  "flagship_module": "Nutz.F3_Rank333_GE20_ZeroHyp",
   "flagship_theorems": [
-    "GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP",
-    "GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP"
+    "Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP",
+    "Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP"
   ],
   "total_modules_audited": 165,
   "total_modules_passed": 165,
@@ -42,7 +42,7 @@
   },
   "modules": [
     {
-      "module": "GodelFMM.F3_D7_BaseAlg",
+      "module": "Nutz.F3_D7_BaseAlg",
       "src_sha256": null,
       "lines": 1186,
       "bytes": 67828,
@@ -60,7 +60,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_BnF",
+      "module": "Nutz.F3_D7_BnF",
       "src_sha256": null,
       "lines": 2653,
       "bytes": 144989,
@@ -78,7 +78,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim12",
+      "module": "Nutz.F3_D7_Dim12",
       "src_sha256": "a206cf61c484cdaf63f52fa0d04aa96710173efc892a3ca01ad09133a93c2662",
       "lines": 70,
       "bytes": 3292,
@@ -96,7 +96,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim3",
+      "module": "Nutz.F3_D7_Dim3",
       "src_sha256": "3f6c50616ddc918b8f123147f3954514dca5aeffcaf1aae634ccf7beae92ec70",
       "lines": 264,
       "bytes": 36670,
@@ -114,7 +114,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_0",
+      "module": "Nutz.F3_D7_Dim4_0",
       "src_sha256": "85ecb28a5593334fb3420c3a68bf41df0acb3a1851182e35a028e8e63011ca9a",
       "lines": 274,
       "bytes": 50896,
@@ -132,7 +132,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_1",
+      "module": "Nutz.F3_D7_Dim4_1",
       "src_sha256": "869e672a08023692a332967a6e75a18aafdfcdde7f4d4383b55af540f441022c",
       "lines": 463,
       "bytes": 123027,
@@ -150,7 +150,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_2",
+      "module": "Nutz.F3_D7_Dim4_2",
       "src_sha256": "5d74063854961f6be78ffe84969db66ce58f33e66050885018925342b8d56261",
       "lines": 407,
       "bytes": 98957,
@@ -168,7 +168,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_3",
+      "module": "Nutz.F3_D7_Dim4_3",
       "src_sha256": "bf310aa69524b2ae318491904cc7de97ce757c55f306f03718d9d3855d860b12",
       "lines": 395,
       "bytes": 82770,
@@ -186,7 +186,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_4",
+      "module": "Nutz.F3_D7_Dim4_4",
       "src_sha256": "7a543d2c9c64e7d65ccc362faf58ba06af87ffcb83cdadd72957a8d16a5de233",
       "lines": 399,
       "bytes": 91433,
@@ -204,7 +204,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_5",
+      "module": "Nutz.F3_D7_Dim4_5",
       "src_sha256": "9c7fef585024756384555bb646970d4ef23c6a6f7b3cf71ff9afdbf78b962721",
       "lines": 420,
       "bytes": 104736,
@@ -222,7 +222,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_6",
+      "module": "Nutz.F3_D7_Dim4_6",
       "src_sha256": "a7aded93339427d9cfdda1b3c8ffe9d61b974405242847512a23224c723f8acf",
       "lines": 449,
       "bytes": 213861,
@@ -240,7 +240,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_7",
+      "module": "Nutz.F3_D7_Dim4_7",
       "src_sha256": "75b1be06da1883310a0e6d30b022ff8c6367a424f4c9ca09763bd49a53bc9073",
       "lines": 444,
       "bytes": 108403,
@@ -258,7 +258,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim4_8",
+      "module": "Nutz.F3_D7_Dim4_8",
       "src_sha256": "72dda0893a289e059c425a38f92bbcd1c17f75971be3a8d422dc20c658c4ceb0",
       "lines": 266,
       "bytes": 122505,
@@ -276,7 +276,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_0",
+      "module": "Nutz.F3_D7_Dim5_0",
       "src_sha256": "9ffb2c8363a6d7296d85f2764defa981c62c250e173df2b286160483b6e0ef32",
       "lines": 161,
       "bytes": 26842,
@@ -294,7 +294,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_1",
+      "module": "Nutz.F3_D7_Dim5_1",
       "src_sha256": "280805d5bfe9e11b9a103f80ebaf1b80b0eaa1fcdb83724469f011a61f4170e4",
       "lines": 268,
       "bytes": 148744,
@@ -312,7 +312,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_10",
+      "module": "Nutz.F3_D7_Dim5_10",
       "src_sha256": "115a0c719eb11e8f9f33dffd1dec2cd73e97187f3092c76fbd022c66e5cc9276",
       "lines": 359,
       "bytes": 338713,
@@ -330,7 +330,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_11",
+      "module": "Nutz.F3_D7_Dim5_11",
       "src_sha256": "2188e3e1a42172e3bbf19f57c4b6b01f203faf92769ee00aacf68cb6696311c1",
       "lines": 473,
       "bytes": 543564,
@@ -348,7 +348,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_12",
+      "module": "Nutz.F3_D7_Dim5_12",
       "src_sha256": "48ceb3913672ac920993516c6ac057d5fb090cd5cb981fbabcc9236b3784f007",
       "lines": 388,
       "bytes": 428357,
@@ -366,7 +366,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_13",
+      "module": "Nutz.F3_D7_Dim5_13",
       "src_sha256": "06002af4729e67832af911cfad87904490f10b08fb8ee7d1775ef3bd37fedecf",
       "lines": 374,
       "bytes": 216105,
@@ -384,7 +384,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_14",
+      "module": "Nutz.F3_D7_Dim5_14",
       "src_sha256": "36c872a7bdde49f5c262d87023207b44e5dc02cffe5bc1d7164fd02fc684c424",
       "lines": 420,
       "bytes": 537983,
@@ -402,7 +402,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_15",
+      "module": "Nutz.F3_D7_Dim5_15",
       "src_sha256": "df9fa497b1915b38f8fc15f40369e71cb3583bd64ca8d4b726646f235972c7d2",
       "lines": 558,
       "bytes": 897710,
@@ -420,7 +420,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_16",
+      "module": "Nutz.F3_D7_Dim5_16",
       "src_sha256": "aceb1a432398bcd17cbcddb10ed48a4397f201c441da0960917bcd0a38e20246",
       "lines": 643,
       "bytes": 918212,
@@ -438,7 +438,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_17",
+      "module": "Nutz.F3_D7_Dim5_17",
       "src_sha256": "27bb0b842dddb1c0fb1837ead5a4bf1ac28611f1779795ee78b97ac1dd78b47d",
       "lines": 712,
       "bytes": 824710,
@@ -456,7 +456,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_18",
+      "module": "Nutz.F3_D7_Dim5_18",
       "src_sha256": "951e4204fcb8fd371ac6f94c99af1dab6392d5199a2a836e92598f6b026ae5e0",
       "lines": 592,
       "bytes": 470260,
@@ -474,7 +474,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_19",
+      "module": "Nutz.F3_D7_Dim5_19",
       "src_sha256": "3b76aedd37c71cac43255ab12580cb2b0218d4b46d2e35cf80cff1b76796e726",
       "lines": 598,
       "bytes": 936578,
@@ -492,7 +492,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_2",
+      "module": "Nutz.F3_D7_Dim5_2",
       "src_sha256": "29f71d9a757fc734b63e40e619799ebf1c13c3757cc5f14cc2f489f99a3944f2",
       "lines": 238,
       "bytes": 144790,
@@ -510,7 +510,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_20",
+      "module": "Nutz.F3_D7_Dim5_20",
       "src_sha256": "8528fa14e349c41bd656a5e979e2171f387406daa5102eed131e5103df2668f4",
       "lines": 814,
       "bytes": 816066,
@@ -528,7 +528,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_21",
+      "module": "Nutz.F3_D7_Dim5_21",
       "src_sha256": "1ba9ad3671b391d640c54492f0d53826a8c13be6439bae5cc839501df56ee7d3",
       "lines": 639,
       "bytes": 983202,
@@ -546,7 +546,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_22",
+      "module": "Nutz.F3_D7_Dim5_22",
       "src_sha256": "1d1db12b634e3a86963eba3ec39f7129106b4d7a1f51bc8df7c2a76b5b968143",
       "lines": 343,
       "bytes": 189132,
@@ -564,7 +564,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_23",
+      "module": "Nutz.F3_D7_Dim5_23",
       "src_sha256": "2d5772e11221495b94b95c8617fc658350684d65c2fee1a820fdfba58d9b9b02",
       "lines": 684,
       "bytes": 909006,
@@ -582,7 +582,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_24",
+      "module": "Nutz.F3_D7_Dim5_24",
       "src_sha256": "f33c57e663f8deecd867816bacd6827835edc79c34b990b211829cc0e9a992fc",
       "lines": 612,
       "bytes": 798019,
@@ -600,7 +600,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_25",
+      "module": "Nutz.F3_D7_Dim5_25",
       "src_sha256": "6f36b30db3b8194533f2cb16d84af2fac0b9783cefda6e45ddbe406e2672afd5",
       "lines": 1072,
       "bytes": 1300397,
@@ -618,7 +618,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_26",
+      "module": "Nutz.F3_D7_Dim5_26",
       "src_sha256": "210bd0e7a1e5f81cbe2986bc01f186fa8d8bddec5ad4b77841dc5446d7a4c116",
       "lines": 601,
       "bytes": 765798,
@@ -636,7 +636,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_27",
+      "module": "Nutz.F3_D7_Dim5_27",
       "src_sha256": "b6d3dda6775d1fe6a2ecdd6b4865d26b558d9106f3d546ce2d5f63e851ffde60",
       "lines": 621,
       "bytes": 810400,
@@ -654,7 +654,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_28",
+      "module": "Nutz.F3_D7_Dim5_28",
       "src_sha256": "c63f3cabbbe03d6300c756bf4a2b0e4033fcaaa955e31c8d9b9f5cba7e684ced",
       "lines": 703,
       "bytes": 1041948,
@@ -672,7 +672,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_29",
+      "module": "Nutz.F3_D7_Dim5_29",
       "src_sha256": "e19f77deaea2a42a11578ec44f6cd6a9658d1890547c525fa9e0153ea6bd369f",
       "lines": 658,
       "bytes": 1054321,
@@ -690,7 +690,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_3",
+      "module": "Nutz.F3_D7_Dim5_3",
       "src_sha256": "3ccf8ce3db1361ce57c9f85a2475f4041b6d586b44005ab7776ca64ac1a2f9c0",
       "lines": 250,
       "bytes": 140077,
@@ -708,7 +708,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_30",
+      "module": "Nutz.F3_D7_Dim5_30",
       "src_sha256": "5021899419c6b462a23b4060a584958d04def020180803d89c9087b0e94ac34e",
       "lines": 823,
       "bytes": 846003,
@@ -726,7 +726,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_30_P1",
+      "module": "Nutz.F3_D7_Dim5_30_P1",
       "src_sha256": "4e0e86c1978579cbaf620573f03aad20c23bc0fc7d1d793b53940d4b9446b5cb",
       "lines": 110,
       "bytes": 86818,
@@ -744,7 +744,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_30_P2",
+      "module": "Nutz.F3_D7_Dim5_30_P2",
       "src_sha256": "0f1358ea2a053d934d724cc9208e9e930b75d57ebbb3dd4dd092510a981dec9d",
       "lines": 211,
       "bytes": 158336,
@@ -762,7 +762,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_30_P3",
+      "module": "Nutz.F3_D7_Dim5_30_P3",
       "src_sha256": "6c9372fafb355177dae5cb2ff9cf4f157c4fabcce3ae5884380c203d7582c4a8",
       "lines": 64,
       "bytes": 535406,
@@ -780,7 +780,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_31",
+      "module": "Nutz.F3_D7_Dim5_31",
       "src_sha256": "5f5b024fdb86181c3b3aa4a1d8d6a314dd5f800548c0ea8de0017bc409ccf19e",
       "lines": 585,
       "bytes": 556159,
@@ -798,7 +798,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_31_P1",
+      "module": "Nutz.F3_D7_Dim5_31_P1",
       "src_sha256": "4251396cb39cfb128ec69c374d5550b553aa1aa70dba73b64e60211adde56240",
       "lines": 95,
       "bytes": 68148,
@@ -816,7 +816,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_31_P2",
+      "module": "Nutz.F3_D7_Dim5_31_P2",
       "src_sha256": "974b068a9d66ee6497228f93df9f46e89272c4693d7b262dcacebdad48a52f1b",
       "lines": 187,
       "bytes": 143560,
@@ -834,7 +834,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_31_P3",
+      "module": "Nutz.F3_D7_Dim5_31_P3",
       "src_sha256": "13c1e8a73a42fc3f6eecd4de4c946b7e8c60dd7e44b1700d0c8fd21c12df964c",
       "lines": 60,
       "bytes": 424597,
@@ -852,7 +852,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_32",
+      "module": "Nutz.F3_D7_Dim5_32",
       "src_sha256": "8222fc8da961423ff812347da5835fa9cf7dfe79c7c99b46bf2e6007306f3531",
       "lines": 700,
       "bytes": 676527,
@@ -870,7 +870,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_32_P1",
+      "module": "Nutz.F3_D7_Dim5_32_P1",
       "src_sha256": "69ea727efe8885c0ba7807cea64d32f82cbd4d008ee3c7ff42c2fbf63f210a9e",
       "lines": 102,
       "bytes": 78659,
@@ -888,7 +888,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_32_P2",
+      "module": "Nutz.F3_D7_Dim5_32_P2",
       "src_sha256": "dccf69bed7a48bf37efd53d1d6042c63e3af581826f017c43c23e3ae0cb9863f",
       "lines": 199,
       "bytes": 154697,
@@ -906,7 +906,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_32_P3",
+      "module": "Nutz.F3_D7_Dim5_32_P3",
       "src_sha256": "3681fb42edff1ab6f1212d3fe1a31c3f391357648d3b3b6ac4fb2d2ad4f6373f",
       "lines": 62,
       "bytes": 484381,
@@ -924,7 +924,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_33",
+      "module": "Nutz.F3_D7_Dim5_33",
       "src_sha256": "9ac1a9eb94b71b5e6a8349d292b7b50fa56c894f22ffd1e9e787f19dfd5aaf5b",
       "lines": 742,
       "bytes": 746169,
@@ -942,7 +942,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_33_P1",
+      "module": "Nutz.F3_D7_Dim5_33_P1",
       "src_sha256": "9da2b3397569081cba4e167b8ff4d39000d0cc6f642fbca508a446078bca5568",
       "lines": 110,
       "bytes": 84671,
@@ -960,7 +960,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_33_P2",
+      "module": "Nutz.F3_D7_Dim5_33_P2",
       "src_sha256": "eb2c8668c167b26e4496d852bfaea6b229b2220c53b871349f564d47dc3252e7",
       "lines": 199,
       "bytes": 152678,
@@ -978,7 +978,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_33_P3",
+      "module": "Nutz.F3_D7_Dim5_33_P3",
       "src_sha256": "6d1f5875ba02b5749e4dc3646b2ee4fd48e79f4b0a49410ccafa55c6466bdd07",
       "lines": 62,
       "bytes": 490971,
@@ -996,7 +996,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_34",
+      "module": "Nutz.F3_D7_Dim5_34",
       "src_sha256": "1bbbc3aa75abb394160deca1ae9f383cde39bda1b7a6b757b555bc89385b8553",
       "lines": 451,
       "bytes": 618813,
@@ -1014,7 +1014,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_35",
+      "module": "Nutz.F3_D7_Dim5_35",
       "src_sha256": "b4ec7534481a497d0ef38a7c1269ab8743eb6ac5ef86f782e7aaeb1bdd59f3eb",
       "lines": 579,
       "bytes": 988610,
@@ -1032,7 +1032,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_36",
+      "module": "Nutz.F3_D7_Dim5_36",
       "src_sha256": "2c9f4fbbb91ae6d48da87e70fc505b0f102817de1eaf257cc42cf332274a428c",
       "lines": 587,
       "bytes": 890223,
@@ -1050,7 +1050,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_37",
+      "module": "Nutz.F3_D7_Dim5_37",
       "src_sha256": "ed126657b748a62e8f4d5d31bdb029dc8c4d0f252b519ff576803c27550773b0",
       "lines": 612,
       "bytes": 906514,
@@ -1068,7 +1068,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_38",
+      "module": "Nutz.F3_D7_Dim5_38",
       "src_sha256": "81554fc4b9e05bf4c7029ea0c132b15b2193a3f5c1598a1dd2c96a6329285d62",
       "lines": 478,
       "bytes": 748466,
@@ -1086,7 +1086,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_39",
+      "module": "Nutz.F3_D7_Dim5_39",
       "src_sha256": "943d7da4b6354d63fb236b9cb416d13906da35d10c5e532b01ac8c9ae8c4c625",
       "lines": 484,
       "bytes": 774873,
@@ -1104,7 +1104,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_4",
+      "module": "Nutz.F3_D7_Dim5_4",
       "src_sha256": "e4ddb3260fdd2ce1c6da6dccd8dca8168232f6a3162ddd0ccc6e3e3713717a34",
       "lines": 296,
       "bytes": 166473,
@@ -1122,7 +1122,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_40",
+      "module": "Nutz.F3_D7_Dim5_40",
       "src_sha256": "9c568063c489c0843b4d614cf94ebe69e504a5a93960d60e13dceda3aa653280",
       "lines": 482,
       "bytes": 838596,
@@ -1140,7 +1140,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_41",
+      "module": "Nutz.F3_D7_Dim5_41",
       "src_sha256": "5caad5c7f1d098d990526f284c28525c18bf5c6fb2443e5c1de34c83bc48e604",
       "lines": 553,
       "bytes": 621569,
@@ -1158,7 +1158,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_42",
+      "module": "Nutz.F3_D7_Dim5_42",
       "src_sha256": "36de952a0e7923f0e5f799c69e22fa5c920bb5bca7b567a94da5b67c6c2a5ce4",
       "lines": 763,
       "bytes": 1079700,
@@ -1176,7 +1176,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_43",
+      "module": "Nutz.F3_D7_Dim5_43",
       "src_sha256": "9b67303bb9d4ccab27715f292fb6397184a8b7b33feb5fb9c1f18be66166af26",
       "lines": 306,
       "bytes": 419348,
@@ -1194,7 +1194,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_44",
+      "module": "Nutz.F3_D7_Dim5_44",
       "src_sha256": "d5be7ded1da8172201f37e4434b1acaf1e7ea9014b3a68fc8df0c2154a201b4a",
       "lines": 661,
       "bytes": 1181791,
@@ -1212,7 +1212,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_45",
+      "module": "Nutz.F3_D7_Dim5_45",
       "src_sha256": "1cc144aa6f05b5e42f64fe92405c410f44278b0f73c29a2458acbf7bf16e6dd9",
       "lines": 547,
       "bytes": 898398,
@@ -1230,7 +1230,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_46",
+      "module": "Nutz.F3_D7_Dim5_46",
       "src_sha256": "e0658194c396bfa8cf7e0fcb0051ae563e8dd36dfc25382eb6f2aff3c1adc542",
       "lines": 564,
       "bytes": 867345,
@@ -1248,7 +1248,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_47",
+      "module": "Nutz.F3_D7_Dim5_47",
       "src_sha256": "cc98e3d99072e1e4f9fff14782a55ab418d26184fccd9e9c41365b2a3dbf0a19",
       "lines": 513,
       "bytes": 772239,
@@ -1266,7 +1266,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_48",
+      "module": "Nutz.F3_D7_Dim5_48",
       "src_sha256": "c1713d5630cb5ce464b49b2669a5191db884128fe4e0a327405925c14158409b",
       "lines": 725,
       "bytes": 1705744,
@@ -1284,7 +1284,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_49",
+      "module": "Nutz.F3_D7_Dim5_49",
       "src_sha256": "4feba7966add7e5e7de2f0c1f2b30f2ebe08c490e29e9ef9be33b66e9ec11074",
       "lines": 568,
       "bytes": 1055087,
@@ -1302,7 +1302,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_5",
+      "module": "Nutz.F3_D7_Dim5_5",
       "src_sha256": "e79a06ebd083e0106df8893db36ecef1bc2642032293ae1bf32acd8dad9f1f0c",
       "lines": 271,
       "bytes": 137011,
@@ -1320,7 +1320,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_50",
+      "module": "Nutz.F3_D7_Dim5_50",
       "src_sha256": "63b1600542753906d2713cf48a8f72540940c58eaebe28878164f0f4e2ef8cc6",
       "lines": 210,
       "bytes": 311244,
@@ -1338,7 +1338,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_51",
+      "module": "Nutz.F3_D7_Dim5_51",
       "src_sha256": "642dd541693c218c51f534e3a5846734c1581bcc953c69796f2fe81cc5c09476",
       "lines": 594,
       "bytes": 1267418,
@@ -1356,7 +1356,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_52",
+      "module": "Nutz.F3_D7_Dim5_52",
       "src_sha256": "7d86463078898be56ee80a55d58da67e2e5ef113b7277173e9af83fe1b5aa91e",
       "lines": 690,
       "bytes": 1298054,
@@ -1374,7 +1374,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_53",
+      "module": "Nutz.F3_D7_Dim5_53",
       "src_sha256": "b2ce27fab9d9c01a82defd20b807368dcca2c677b16129f8813e31947655dcc0",
       "lines": 439,
       "bytes": 860442,
@@ -1392,7 +1392,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_54",
+      "module": "Nutz.F3_D7_Dim5_54",
       "src_sha256": "29e8394444c3de5dd226ab29d34656f838d32121b22195eaa7004261aaf61f91",
       "lines": 795,
       "bytes": 1551199,
@@ -1410,7 +1410,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_55",
+      "module": "Nutz.F3_D7_Dim5_55",
       "src_sha256": "c0be8117c093af32becf5f0bac85b9c765d3dfa5e36aaf96a943df81f530f994",
       "lines": 734,
       "bytes": 1389739,
@@ -1428,7 +1428,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_56",
+      "module": "Nutz.F3_D7_Dim5_56",
       "src_sha256": "25320fd5aa260b917c26a2829403a38116321a55261fe54a5560ac0bb9dd1a79",
       "lines": 294,
       "bytes": 456460,
@@ -1446,7 +1446,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_57",
+      "module": "Nutz.F3_D7_Dim5_57",
       "src_sha256": "075fbb8cc42cc3266bdafca2b82cd64704943c0bac77fc2724e6530f890b1d4e",
       "lines": 604,
       "bytes": 1317135,
@@ -1464,7 +1464,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_58",
+      "module": "Nutz.F3_D7_Dim5_58",
       "src_sha256": "1ecd4559bba1e7dac91a75120df61d37077d19f23a6d75b0cc9cf2aff046fd50",
       "lines": 631,
       "bytes": 1184003,
@@ -1482,7 +1482,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_59",
+      "module": "Nutz.F3_D7_Dim5_59",
       "src_sha256": "242c584514ecf8df6856da9903ad5d188250585871a4b914a85cff10a68728ff",
       "lines": 653,
       "bytes": 1414742,
@@ -1500,7 +1500,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_6",
+      "module": "Nutz.F3_D7_Dim5_6",
       "src_sha256": "5c19dfc1bbc80886d8c4085a1b9973ec4302364900df951ee2a0acb8b14096ca",
       "lines": 290,
       "bytes": 145865,
@@ -1518,7 +1518,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_60",
+      "module": "Nutz.F3_D7_Dim5_60",
       "src_sha256": "7dba8c1782694593f12963772575996248826746d5b6ec6481d9f374197279aa",
       "lines": 615,
       "bytes": 1184402,
@@ -1536,7 +1536,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_61",
+      "module": "Nutz.F3_D7_Dim5_61",
       "src_sha256": "29d5e8ed177a091ac573a8f2e77a2ae8a9545d2cc4c8a1e70331aec1be8fa977",
       "lines": 811,
       "bytes": 1386032,
@@ -1554,7 +1554,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_62",
+      "module": "Nutz.F3_D7_Dim5_62",
       "src_sha256": "fddc85c11bd3623869d51776d39465c310561d37a1f3d7bbfe046abdba464b77",
       "lines": 548,
       "bytes": 877186,
@@ -1572,7 +1572,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_63",
+      "module": "Nutz.F3_D7_Dim5_63",
       "src_sha256": "2a7b0f106523786afcb4dc3b9b23cf721ee03071b9ea4c58e6004eaef42cdcad",
       "lines": 680,
       "bytes": 1210740,
@@ -1590,7 +1590,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_64",
+      "module": "Nutz.F3_D7_Dim5_64",
       "src_sha256": "f654057c549bb8d525bed96a5f942f9d6f6c84d52339f0fc44da141deb337c89",
       "lines": 870,
       "bytes": 817872,
@@ -1608,7 +1608,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_65",
+      "module": "Nutz.F3_D7_Dim5_65",
       "src_sha256": "c2aee19f584cc77503f60565aaf42db38a076db7d32596bf555c46158889ce6c",
       "lines": 491,
       "bytes": 694508,
@@ -1626,7 +1626,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_7",
+      "module": "Nutz.F3_D7_Dim5_7",
       "src_sha256": "52344d0fe49c83dd5e914ec41bed8c33894530c2225e19c0bcba72214f8af301",
       "lines": 280,
       "bytes": 139580,
@@ -1644,7 +1644,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_8",
+      "module": "Nutz.F3_D7_Dim5_8",
       "src_sha256": "bfee9f084bd6a17bc8934826823bb9af939be28812637f3d92016615fe1957e2",
       "lines": 280,
       "bytes": 139487,
@@ -1662,7 +1662,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim5_9",
+      "module": "Nutz.F3_D7_Dim5_9",
       "src_sha256": "87d1704baf5039883f676f94a5c868d41baa2f747ffa22cdbbdc598296ae13c8",
       "lines": 269,
       "bytes": 229557,
@@ -1680,7 +1680,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_0",
+      "module": "Nutz.F3_D7_Dim6_0",
       "src_sha256": "94b310cfd46f0e56a27a67a75fd6bef1800f7705e10c0f3c8af134b810266dea",
       "lines": 267,
       "bytes": 191523,
@@ -1698,7 +1698,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_1",
+      "module": "Nutz.F3_D7_Dim6_1",
       "src_sha256": "293dc36fef1098ce1a5e88fa288dfa685e4e582ee9901fb92161cdb944557712",
       "lines": 388,
       "bytes": 327225,
@@ -1716,7 +1716,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_10",
+      "module": "Nutz.F3_D7_Dim6_10",
       "src_sha256": "a317c8d0610b2f3a80d7fc17ae62ad07e6f0390f32d19721779c6860afae4e83",
       "lines": 535,
       "bytes": 599363,
@@ -1734,7 +1734,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_11",
+      "module": "Nutz.F3_D7_Dim6_11",
       "src_sha256": "f06342e3a094e580f7ee7031f3ebf2f35168df74272dd4ef1deffed1e2b61611",
       "lines": 176,
       "bytes": 116516,
@@ -1752,7 +1752,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_12",
+      "module": "Nutz.F3_D7_Dim6_12",
       "src_sha256": "43a0895f69555ac62d2f1cb444450e88d41c6130101828182950fb4396f7d3b1",
       "lines": 402,
       "bytes": 655950,
@@ -1770,7 +1770,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_12_P1",
+      "module": "Nutz.F3_D7_Dim6_12_P1",
       "src_sha256": "46bfbae43c507b51adfa1dd7c4a50e8160d9555679f40412d39991b0df93dad1",
       "lines": 272,
       "bytes": 336954,
@@ -1788,7 +1788,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_12_P2",
+      "module": "Nutz.F3_D7_Dim6_12_P2",
       "src_sha256": "5ab68dbad5c0b8eafd4de9ef0c0699dbbff20cd846ea2794163804341cb286a9",
       "lines": 211,
       "bytes": 178300,
@@ -1806,7 +1806,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_12_P3",
+      "module": "Nutz.F3_D7_Dim6_12_P3",
       "src_sha256": "94dc7741fd0706b1f736ee4d9360d4f819ade30b6d4df918d977f88ca7aea128",
       "lines": 352,
       "bytes": 1060607,
@@ -1824,7 +1824,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_13",
+      "module": "Nutz.F3_D7_Dim6_13",
       "src_sha256": "75eac2a2ade479b202faf59d122747235a29edbeb28360aef4f90439458b1643",
       "lines": 473,
       "bytes": 385665,
@@ -1842,7 +1842,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_14",
+      "module": "Nutz.F3_D7_Dim6_14",
       "src_sha256": "ff2f38fec90dda8fa245609ede291a169399a47c2aca850e97a1a308fd45396c",
       "lines": 549,
       "bytes": 487037,
@@ -1860,7 +1860,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_15",
+      "module": "Nutz.F3_D7_Dim6_15",
       "src_sha256": "2fbb934758cdd665b4759c874781826943c3162a51d998c2c3dcf87052bab839",
       "lines": 312,
       "bytes": 319334,
@@ -1878,7 +1878,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_15_N0",
+      "module": "Nutz.F3_D7_Dim6_15_N0",
       "src_sha256": "927a90fa87c6f37cfa3f2a927e9bd909ebe549b9a1c8c22169e73c64e19429e4",
       "lines": 153,
       "bytes": 112877,
@@ -1896,7 +1896,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_15_P1",
+      "module": "Nutz.F3_D7_Dim6_15_P1",
       "src_sha256": "18d9db6a4f587fcd9425ecc508e55a4ef3864f5ab4ba64491aef3ec6d5564b96",
       "lines": 204,
       "bytes": 233102,
@@ -1914,7 +1914,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_15_P2",
+      "module": "Nutz.F3_D7_Dim6_15_P2",
       "src_sha256": "ccb5409f16214b21fcba28abb121d5d9adde1affdb1b0473b705144e1797789d",
       "lines": 163,
       "bytes": 121957,
@@ -1932,7 +1932,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_15_P3",
+      "module": "Nutz.F3_D7_Dim6_15_P3",
       "src_sha256": "8fc67d9437ffa5278af4bf8fcc522a1777b5b6a78b05680ea49915aa30392a54",
       "lines": 56,
       "bytes": 572699,
@@ -1950,7 +1950,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_16",
+      "module": "Nutz.F3_D7_Dim6_16",
       "src_sha256": "242110948e5179be5198dc76429e40ed9e9184a23e403199655cf593078bbe4e",
       "lines": 468,
       "bytes": 330608,
@@ -1968,7 +1968,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_17",
+      "module": "Nutz.F3_D7_Dim6_17",
       "src_sha256": "514304a6e33a9db60101ce3a910503b1536d3bf09b6d2f18c3c4153e764266db",
       "lines": 319,
       "bytes": 264407,
@@ -1986,7 +1986,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_18",
+      "module": "Nutz.F3_D7_Dim6_18",
       "src_sha256": "c58f4bcd66dc7216a8b9ea0296e40b71b591c8a89158527a4e263f585a4d4133",
       "lines": 137,
       "bytes": 85515,
@@ -2004,7 +2004,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_18_N0",
+      "module": "Nutz.F3_D7_Dim6_18_N0",
       "src_sha256": "0c60edc771c229c5be3ad9bced266453a9cc4d42296f8151dd922ccd10e0e231",
       "lines": 68,
       "bytes": 14195,
@@ -2022,7 +2022,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_18_N0_P1",
+      "module": "Nutz.F3_D7_Dim6_18_N0_P1",
       "src_sha256": "3ffb15ae8b6a3f67e4f050b1090fb9cedec37ada93b61d38392bf42144ec0b5b",
       "lines": 356,
       "bytes": 493088,
@@ -2040,7 +2040,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_19",
+      "module": "Nutz.F3_D7_Dim6_19",
       "src_sha256": "dbeb057cb4db341685f0b626f33de9a40e866f18e9cbdffb6520ca1117fe21e7",
       "lines": 234,
       "bytes": 211823,
@@ -2058,7 +2058,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_19_N0",
+      "module": "Nutz.F3_D7_Dim6_19_N0",
       "src_sha256": "15268902ccedcd29f71698f6e507866308ede7925c267d5da6b4936bdcbeccd4",
       "lines": 218,
       "bytes": 210557,
@@ -2076,7 +2076,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_2",
+      "module": "Nutz.F3_D7_Dim6_2",
       "src_sha256": "9cff79a7cfe1dc73223bbd7ba57f91caa53a68df5998d337c85c4870b0c6309d",
       "lines": 363,
       "bytes": 274127,
@@ -2094,7 +2094,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_3",
+      "module": "Nutz.F3_D7_Dim6_3",
       "src_sha256": "a7c22c08b4193de514a6658d52c0c990b9e01b28efd37e04267347a65b65e622",
       "lines": 372,
       "bytes": 296313,
@@ -2112,7 +2112,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_4",
+      "module": "Nutz.F3_D7_Dim6_4",
       "src_sha256": "48ccc88ea627a245ba5b90396a1343a732f871c6a60158c8018d4de0e26d6857",
       "lines": 366,
       "bytes": 290566,
@@ -2130,7 +2130,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_5",
+      "module": "Nutz.F3_D7_Dim6_5",
       "src_sha256": "0ec193d00623428dbaa194b464fc5ae2748fe06e2e9eb55ecc8d1dd7369f6677",
       "lines": 378,
       "bytes": 294055,
@@ -2148,7 +2148,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_6",
+      "module": "Nutz.F3_D7_Dim6_6",
       "src_sha256": "d74762004adad449f2d62ae3e92df16ad223eca57f2600a89978bfcf13699095",
       "lines": 368,
       "bytes": 287752,
@@ -2166,7 +2166,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_7",
+      "module": "Nutz.F3_D7_Dim6_7",
       "src_sha256": "1d289ff5dd83a5981b6800a4cb40492951b22d4779abd5f45560aa9928445f51",
       "lines": 342,
       "bytes": 262226,
@@ -2184,7 +2184,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_8",
+      "module": "Nutz.F3_D7_Dim6_8",
       "src_sha256": "6f4295841e48036a94269664b0b8f4a4770c35fad4a0a6d349c5397db0b0b8aa",
       "lines": 327,
       "bytes": 260362,
@@ -2202,7 +2202,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Dim6_9",
+      "module": "Nutz.F3_D7_Dim6_9",
       "src_sha256": "1889f0550a0328da08b39f26c0da4a2342c1d8c8bc203b63e99c286bb6d4871e",
       "lines": 467,
       "bytes": 370177,
@@ -2220,7 +2220,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_FastCheck",
+      "module": "Nutz.F3_D7_FastCheck",
       "src_sha256": null,
       "lines": 2494,
       "bytes": 148105,
@@ -2238,7 +2238,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_FastOps",
+      "module": "Nutz.F3_D7_FastOps",
       "src_sha256": null,
       "lines": 1935,
       "bytes": 105276,
@@ -2256,7 +2256,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_ForbFast",
+      "module": "Nutz.F3_D7_ForbFast",
       "src_sha256": null,
       "lines": 240,
       "bytes": 21522,
@@ -2274,7 +2274,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718",
+      "module": "Nutz.F3_D7_G718",
       "src_sha256": "6ec9d2eb635ce3663222a7ca2dfc91e34a484d9a8f2b5faffec97f4d6d499fb4",
       "lines": 89,
       "bytes": 9053,
@@ -2292,7 +2292,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P1",
+      "module": "Nutz.F3_D7_G718_P1",
       "src_sha256": "50784958acc1555629deffbed4e056be0b7b1d268ded6c82fa0d22cd021686cc",
       "lines": 243,
       "bytes": 354599,
@@ -2310,7 +2310,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P2",
+      "module": "Nutz.F3_D7_G718_P2",
       "src_sha256": "bb0d2e830257b273a14048e021043caddda26839c81d4c5b7a9862608fb85d11",
       "lines": 174,
       "bytes": 179329,
@@ -2328,7 +2328,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P2a",
+      "module": "Nutz.F3_D7_G718_P2a",
       "src_sha256": "134b8178f3756274c4218e05b0b4fe1f9fcf81c25e4b28c5e2110873c965c3e1",
       "lines": 174,
       "bytes": 193421,
@@ -2346,7 +2346,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P2b",
+      "module": "Nutz.F3_D7_G718_P2b",
       "src_sha256": "f37348c8714c6110655c6a10f41f871546496bbff262eaf093c3bb051e6e1e57",
       "lines": 174,
       "bytes": 187473,
@@ -2364,7 +2364,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3",
+      "module": "Nutz.F3_D7_G718_P3",
       "src_sha256": "6f54e796152df978c6414a4f817f3cf127021a8685e07d10ca94c9da986b9a64",
       "lines": 39,
       "bytes": 8320,
@@ -2381,7 +2381,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3a",
+      "module": "Nutz.F3_D7_G718_P3a",
       "src_sha256": "c9518769409a64f49e45aa020ff6d4b6551073f25475e1d7853db4f3cd597bb0",
       "lines": 263,
       "bytes": 161430,
@@ -2399,7 +2399,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3b",
+      "module": "Nutz.F3_D7_G718_P3b",
       "src_sha256": "f567c2da85936d46b6729f8a1ae9ca983fea642c9d91fed7f2883fd438e786ad",
       "lines": 25,
       "bytes": 4111,
@@ -2413,7 +2413,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3b0",
+      "module": "Nutz.F3_D7_G718_P3b0",
       "src_sha256": "c03e39f3bc7e911720a8d3fd263bc0bfb73ae0db34eb66df7fa41e5f1707b616",
       "lines": 17,
       "bytes": 511924,
@@ -2427,7 +2427,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3b1",
+      "module": "Nutz.F3_D7_G718_P3b1",
       "src_sha256": "e9d86a6400cadefa4c88e7306e938b442aaf9ec4082ea90e747a09b9483aec60",
       "lines": 17,
       "bytes": 511880,
@@ -2441,7 +2441,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3b2",
+      "module": "Nutz.F3_D7_G718_P3b2",
       "src_sha256": "c8e59694982a20dd7e3b9297d2b6b9082faa50e6345596ce27bb1555240d9eae",
       "lines": 17,
       "bytes": 511873,
@@ -2455,7 +2455,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3b3",
+      "module": "Nutz.F3_D7_G718_P3b3",
       "src_sha256": "b2834539154768e05971331788fd5a501a9c4bb0af994004e117b75b3bad0417",
       "lines": 17,
       "bytes": 510821,
@@ -2469,7 +2469,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3c0",
+      "module": "Nutz.F3_D7_G718_P3c0",
       "src_sha256": "43a88d8669312abdb3d2ab9eb09ca87a44edd323ead54e306cf57237ce557994",
       "lines": 55,
       "bytes": 3917,
@@ -2485,7 +2485,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3c1",
+      "module": "Nutz.F3_D7_G718_P3c1",
       "src_sha256": "f30218d6dd33dcac07e4124f839ab4bfa35d5b6bafc69fb0be7703369f8c1394",
       "lines": 55,
       "bytes": 3953,
@@ -2501,7 +2501,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P3c2",
+      "module": "Nutz.F3_D7_G718_P3c2",
       "src_sha256": "4f87ad08e0789f874ed09ebb8ca3d054136f1d2a52a9e670ea00bdedba1eec97",
       "lines": 53,
       "bytes": 3714,
@@ -2517,7 +2517,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P4",
+      "module": "Nutz.F3_D7_G718_P4",
       "src_sha256": "ee72ccd2f74ccf12b69915bf68272ea14036d8fb421a494d5324e878853ac8fd",
       "lines": 189,
       "bytes": 266494,
@@ -2535,7 +2535,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P4a",
+      "module": "Nutz.F3_D7_G718_P4a",
       "src_sha256": "c15306a00b3d74a8c01f6089d77c44ce65e6027159594194176486b398faf25e",
       "lines": 201,
       "bytes": 273688,
@@ -2553,7 +2553,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P4b",
+      "module": "Nutz.F3_D7_G718_P4b",
       "src_sha256": "756313ebac11a38be018de7a52ab88d6fb462760399f5452aa3f19123b6a63c1",
       "lines": 211,
       "bytes": 270183,
@@ -2571,7 +2571,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G718_P4c",
+      "module": "Nutz.F3_D7_G718_P4c",
       "src_sha256": "e979264d315aa56b253121526505509ea6ae52bd2fa7aa31cb18178ed587b9dd",
       "lines": 194,
       "bytes": 270271,
@@ -2589,7 +2589,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G720",
+      "module": "Nutz.F3_D7_G720",
       "src_sha256": "2d2b237e7b0fc9971d6749f64d9d8309e11248c471f5828705cce993797f8fc7",
       "lines": 224,
       "bytes": 129673,
@@ -2607,7 +2607,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G720_P1",
+      "module": "Nutz.F3_D7_G720_P1",
       "src_sha256": "a07f6d296a47b0db426a88ec656e70019da8d4fa973f2d4f27c8880e64cdf570",
       "lines": 181,
       "bytes": 250212,
@@ -2625,7 +2625,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G720_P2",
+      "module": "Nutz.F3_D7_G720_P2",
       "src_sha256": "4c0ca3583feee5da260271b42d5561adc5ad42bbc8ebad0b3744e152ff6c6686",
       "lines": 91,
       "bytes": 66012,
@@ -2643,7 +2643,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G720_P3",
+      "module": "Nutz.F3_D7_G720_P3",
       "src_sha256": "a4d5d2af8ec448a57e5a88d47c1d60fb05aea9aebed6e75848e770fd9314126c",
       "lines": 116,
       "bytes": 207718,
@@ -2661,7 +2661,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G722",
+      "module": "Nutz.F3_D7_G722",
       "src_sha256": "c711ea7271c993ef7175304fcd65555a1efd68c46e6f0fd77666b3bf4243ef69",
       "lines": 221,
       "bytes": 234736,
@@ -2679,7 +2679,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G723",
+      "module": "Nutz.F3_D7_G723",
       "src_sha256": "62a64cf73e4c20be7cce049fb3719464a689ec91fcbb6f4c139e668d56824ca4",
       "lines": 120,
       "bytes": 43380,
@@ -2697,7 +2697,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G723_P1",
+      "module": "Nutz.F3_D7_G723_P1",
       "src_sha256": "efe6d338f6b694b56e1babf1b12f5178322a4ac77c0f21fea3267b64e5e48f28",
       "lines": 181,
       "bytes": 245310,
@@ -2715,7 +2715,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G723_P2",
+      "module": "Nutz.F3_D7_G723_P2",
       "src_sha256": "01e97aa48debfba7bea481fb66ece4a89c9e37b09982d0310a3804e96e4747e3",
       "lines": 55,
       "bytes": 21751,
@@ -2733,7 +2733,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G723_P3",
+      "module": "Nutz.F3_D7_G723_P3",
       "src_sha256": "08ba58af80727dcfb9e180e879612a3420c09fe495197f94eee1f48bcadd97b5",
       "lines": 134,
       "bytes": 83315,
@@ -2751,7 +2751,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G724",
+      "module": "Nutz.F3_D7_G724",
       "src_sha256": "6dbe859737a138136c17bad8b272b1b63d2a007b50890e9927fbccd7cd18c129",
       "lines": 216,
       "bytes": 234293,
@@ -2769,7 +2769,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G726",
+      "module": "Nutz.F3_D7_G726",
       "src_sha256": "a8aeb9ee1a1e40955c5c5a4ba1b8802f6cdd70f7ae125e44cb317767608c7a90",
       "lines": 174,
       "bytes": 197097,
@@ -2787,7 +2787,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G726_P1",
+      "module": "Nutz.F3_D7_G726_P1",
       "src_sha256": "a2101931c3bac215c28a3e6d9d9b18a264c6a1d3e86386645fff90697e0fac54",
       "lines": 235,
       "bytes": 340886,
@@ -2805,7 +2805,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G726_P2",
+      "module": "Nutz.F3_D7_G726_P2",
       "src_sha256": "2add431b9bc10b206f6d8494088cfaecc7fda17ac27301f29b21764bb6be3666",
       "lines": 109,
       "bytes": 108421,
@@ -2823,7 +2823,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G726_P3",
+      "module": "Nutz.F3_D7_G726_P3",
       "src_sha256": "b9e4037b7e06f2c96ed7f620f8f3fee8f31a8e022ac1fb77619707bf73e41e95",
       "lines": 407,
       "bytes": 583089,
@@ -2841,7 +2841,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G727",
+      "module": "Nutz.F3_D7_G727",
       "src_sha256": "dfa8dd3616c188660069ca9be130713911592b9e0d3f2c53e3ce190dded0192b",
       "lines": 221,
       "bytes": 286713,
@@ -2859,7 +2859,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G727_P1",
+      "module": "Nutz.F3_D7_G727_P1",
       "src_sha256": "f034480ba72a50b445450a5b49b1a128a9fba1d5d4d9a3d16cd687a68d45c299",
       "lines": 228,
       "bytes": 326611,
@@ -2877,7 +2877,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G727_P2",
+      "module": "Nutz.F3_D7_G727_P2",
       "src_sha256": "ccabadda55d1d4b94b3aa6eef9c0e4e0bb9f706799faaaebb25f1013091d95d4",
       "lines": 121,
       "bytes": 105826,
@@ -2895,7 +2895,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G727_P3",
+      "module": "Nutz.F3_D7_G727_P3",
       "src_sha256": "753d768ed03d77c96999e0542142c5253e22f27b4b98d8a5b0139cd49a4962ef",
       "lines": 733,
       "bytes": 734689,
@@ -2913,7 +2913,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G730",
+      "module": "Nutz.F3_D7_G730",
       "src_sha256": "07ccd4e570362eee97c380aff0049de730f20e88ec28580ffd4c05b36acbf52d",
       "lines": 205,
       "bytes": 217975,
@@ -2931,7 +2931,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_G731",
+      "module": "Nutz.F3_D7_G731",
       "src_sha256": "3915a52b46366114de641e907e5780bc2f3be6bcb26d01160837098d74374a42",
       "lines": 198,
       "bytes": 214302,
@@ -2949,7 +2949,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_D7_Kernel",
+      "module": "Nutz.F3_D7_Kernel",
       "src_sha256": null,
       "lines": 1217,
       "bytes": 64165,
@@ -2967,7 +2967,7 @@
       "kernel2_bad_axioms": []
     },
     {
-      "module": "GodelFMM.F3_Rank333_GE20_ZeroHyp",
+      "module": "Nutz.F3_Rank333_GE20_ZeroHyp",
       "src_sha256": "10e341f1a223543dcca8ef748ba3227dd56c4e82a243c22d293c6d8b5e86a495",
       "lines": 54,
       "bytes": 2006,

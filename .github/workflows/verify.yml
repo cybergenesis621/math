@@ -49,31 +49,31 @@ jobs:
         run: |
           python3 verify/compile_dag.py \
             --src-root proofs/world-records/sha256-arx-bounds \
-            --root-module GodelAscension.SHA256_ReducedAttacks \
-            --root-module GodelAscension.SHA256_ProvableBounds \
-            --theorem GodelAscension.SHA256.ReducedAttacks.sha256_full_collision_R21_std_iv \
-            --theorem GodelAscension.SHA256.ReducedAttacks.sha256_sfs_collision_R24 \
-            --theorem GodelAscension.SHA256.ProvableBounds.subadditive_round_bound \
+            --root-module Nutz.SHA256_ReducedAttacks \
+            --root-module Nutz.SHA256_ProvableBounds \
+            --theorem Nutz.SHA256.ReducedAttacks.sha256_full_collision_R21_std_iv \
+            --theorem Nutz.SHA256.ReducedAttacks.sha256_sfs_collision_R24 \
+            --theorem Nutz.SHA256.ProvableBounds.subadditive_round_bound \
             --allowed-axioms "propext,Quot.sound" \
             --jobs 2 --threads 2 --memory 4096
       - name: Verify Turan K4^(3) Kernel & N=5 (<= 19/32)
         run: |
           python3 verify/compile_dag.py \
             --src-root proofs/world-records/turan-k43/lean \
-            --root-module GodelAscension.TuranK43_N5_19over32 \
-            --theorem GodelAscension.TuranK43_N5_19over32.turanK43_n5_19over32_bound \
-            --theorem GodelAscension.TuranK43_N5_19over32.turanK43_n5_19over32_finite_hyper3_bound \
+            --root-module Nutz.TuranK43_N5_19over32 \
+            --theorem Nutz.TuranK43_N5_19over32.turanK43_n5_19over32_bound \
+            --theorem Nutz.TuranK43_N5_19over32.turanK43_n5_19over32_finite_hyper3_bound \
             --jobs 2 --threads 2 --memory 4096
       - name: Verify 5-Vertex Tournament Inducibility N=6 Proofs (T5=5/16, T9=15/128, etc.)
         run: |
           python3 verify/compile_dag.py \
             --src-root proofs/world-records/tournament-inducibility/lean \
-            --root-module GodelAscension.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6 \
-            --root-module GodelAscension.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6 \
-            --root-module GodelAscension.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6 \
-            --root-module GodelAscension.FlagSDP_R2_Tourn5_T9_15over128_N6 \
-            --root-module GodelAscension.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6 \
-            --root-module GodelAscension.FlagSDP_R2_K4Minus3Graph_N6 \
+            --root-module Nutz.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6 \
+            --root-module Nutz.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6 \
+            --root-module Nutz.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6 \
+            --root-module Nutz.FlagSDP_R2_Tourn5_T9_15over128_N6 \
+            --root-module Nutz.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6 \
+            --root-module Nutz.FlagSDP_R2_K4Minus3Graph_N6 \
             --jobs 4 --threads 1 --memory 4096
 
   lean-cayley-ac63:
@@ -89,9 +89,9 @@ jobs:
         run: |
           python3 verify/compile_dag.py \
             --src-root proofs/world-records/permutation-codes/Cayley_AC_6_3 \
-            --root-module GodelAscension.Cayley_AC_6_3_EndToEnd \
-            --theorem GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end \
-            --theorem GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid \
+            --root-module Nutz.Cayley_AC_6_3_EndToEnd \
+            --theorem Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end \
+            --theorem Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid \
             --jobs 4 --threads 1 --memory 4096
 
   lean-f3-rank333-ge20:
@@ -112,7 +112,7 @@ jobs:
         run: |
           python3 verify/compile_dag.py \
             --src-root F3_Rank333_GE20_ZeroHyp_165modules \
-            --root-module GodelFMM.F3_Rank333_GE20_ZeroHyp \
-            --theorem GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP \
-            --theorem GodelFMM.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP \
+            --root-module Nutz.F3_Rank333_GE20_ZeroHyp \
+            --theorem Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_ge_20_ZERO_HYP \
+            --theorem Nutz.F3_Rank333_GE20_ZeroHyp.f3_matmul3_rank_bracket_ZERO_HYP \
             --jobs 4 --threads 1 --memory 4096

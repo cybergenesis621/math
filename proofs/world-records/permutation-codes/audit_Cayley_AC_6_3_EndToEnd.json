@@ -1,6 +1,6 @@
 {
-  "theorem": "GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end",
-  "witness_theorem": "GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid",
+  "theorem": "Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end",
+  "witness_theorem": "Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid",
   "statement": "\u2200 (C : List (Fin 720)), C.Nodup \u2192 IsCayleyPerm6Code C 3 \u2192 C.length \u2264 37",
   "beats_prior_nov2026_ub": "40 -> 37 (-3 codewords vs arXiv:2611.14819v1 Table 2)",
   "zero_IsGramPSD_hypothesis": true,
@@ -18,6 +18,6 @@
   ],
   "kernel2_lean_stdin_ok": true,
   "kernel2_bad_axioms": [],
-  "kernel2_output": "GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end : \u2200 (C : List (Fin 720)),\n  C.Nodup \u2192 GodelAscension.Cayley_AC_6_4_Group.IsCayleyPerm6Code C 3 \u2192 C.length \u2264 37\n'GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nGodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid : GodelAscension.Cayley_AC_6_3_EndToEnd.witnessCode23.length =\n    23 \u2227\n  GodelAscension.Cayley_AC_6_3_EndToEnd.witnessCode23.Nodup \u2227\n    GodelAscension.Cayley_AC_6_4_Group.IsCayleyPerm6Code GodelAscension.Cayley_AC_6_3_EndToEnd.witnessCode23 3\n'GodelAscension.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid' depends on axioms: [propext, Quot.sound]",
+  "kernel2_output": "Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end : \u2200 (C : List (Fin 720)),\n  C.Nodup \u2192 Nutz.Cayley_AC_6_4_Group.IsCayleyPerm6Code C 3 \u2192 C.length \u2264 37\n'Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_end_to_end' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nNutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid : Nutz.Cayley_AC_6_3_EndToEnd.witnessCode23.length =\n    23 \u2227\n  Nutz.Cayley_AC_6_3_EndToEnd.witnessCode23.Nodup \u2227\n    Nutz.Cayley_AC_6_4_Group.IsCayleyPerm6Code Nutz.Cayley_AC_6_3_EndToEnd.witnessCode23 3\n'Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid' depends on axioms: [propext, Quot.sound]",
   "dual_kernel_all_pass": true
 }

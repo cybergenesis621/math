@@ -1,5 +1,5 @@
 /-
-  GodelFMM.F3_Rank333_GE20_ZeroHyp — 100% ZERO-HYPOTHESIS PROOF OF R_{F_3}(<3,3,3>) >= 20!
+  Nutz.F3_Rank333_GE20_ZeroHyp — 100% ZERO-HYPOTHESIS PROOF OF R_{F_3}(<3,3,3>) >= 20!
   =========================================================================================
   Pure Lean 4 Init only: zero external libraries, zero placeholders, zero compiler-trusted evaluation, zero custom axioms.
 
@@ -7,31 +7,31 @@
   down to first-principles bilinear rank axioms inside Pure Lean 4 Init, discharging EVERY
   hypothesis of `F3_Rank333_GE20_Unconditional.f3_matmul3_no_rank_le_19_from_9d7`!
 -/
-import GodelFMM.F3_Rank333_GE20_Unconditional
-import GodelFMM.F3_D7_G718
-import GodelFMM.F3_D7_G720
-import GodelFMM.F3_D7_G722
-import GodelFMM.F3_D7_G723
-import GodelFMM.F3_D7_G724
-import GodelFMM.F3_D7_G726
-import GodelFMM.F3_D7_G727
-import GodelFMM.F3_D7_G730
-import GodelFMM.F3_D7_G731
+import Nutz.F3_Rank333_GE20_Unconditional
+import Nutz.F3_D7_G718
+import Nutz.F3_D7_G720
+import Nutz.F3_D7_G722
+import Nutz.F3_D7_G723
+import Nutz.F3_D7_G724
+import Nutz.F3_D7_G726
+import Nutz.F3_D7_G727
+import Nutz.F3_D7_G730
+import Nutz.F3_D7_G731
 
-namespace GodelFMM.F3_Rank333_GE20_ZeroHyp
+namespace Nutz.F3_Rank333_GE20_ZeroHyp
 
-open GodelFMM.F3Substitution
-open GodelFMM.F3_Rank333_GE20
-open GodelFMM.F3_Rank333_GE20_Unconditional
-open GodelFMM.F3_D7_G718
-open GodelFMM.F3_D7_G720
-open GodelFMM.F3_D7_G722
-open GodelFMM.F3_D7_G723
-open GodelFMM.F3_D7_G724
-open GodelFMM.F3_D7_G726
-open GodelFMM.F3_D7_G727
-open GodelFMM.F3_D7_G730
-open GodelFMM.F3_D7_G731
+open Nutz.F3Substitution
+open Nutz.F3_Rank333_GE20
+open Nutz.F3_Rank333_GE20_Unconditional
+open Nutz.F3_D7_G718
+open Nutz.F3_D7_G720
+open Nutz.F3_D7_G722
+open Nutz.F3_D7_G723
+open Nutz.F3_D7_G724
+open Nutz.F3_D7_G726
+open Nutz.F3_D7_G727
+open Nutz.F3_D7_G730
+open Nutz.F3_D7_G731
 
 /-- **100% ZERO-HYPOTHESIS FLAGSHIP THEOREM:** `R_{F_3}(<3, 3, 3>) >= 20` (`¬ HasBilinearRankLe fullM3 19`)! -/
 theorem f3_matmul3_rank_ge_20_ZERO_HYP : ¬ HasBilinearRankLe fullM3 19 :=
@@ -51,4 +51,4 @@ theorem f3_matmul3_rank_bracket_ZERO_HYP :
     (¬ HasBilinearRankLe fullM3 19) ∧ HasBilinearRankLe fullM3 23 :=
   ⟨f3_matmul3_rank_ge_20_ZERO_HYP, f3_matmul3_rank_le_23⟩
 
-end GodelFMM.F3_Rank333_GE20_ZeroHyp
+end Nutz.F3_Rank333_GE20_ZeroHyp

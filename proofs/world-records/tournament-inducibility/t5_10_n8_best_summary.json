@@ -26,7 +26,7 @@
   "exact_3_over_20_proved": false,
   "exact_n8_obstruction_proved": true,
   "verified_all_6880": true,
-  "cert_path": "ascension\\flag_sdp\\r2\\t5_10_n8_polish5e7_exact_cert.json",
+  "cert_path": "nutz\\flag_sdp\\r2\\t5_10_n8_polish5e7_exact_cert.json",
   "t4_n7_exact_ub": 0.15001038182576817,
   "t4_n7_gap": 1.0381825768174555e-05,
   "gap_reduction_factor_vs_t4": 1.4726332754340787,

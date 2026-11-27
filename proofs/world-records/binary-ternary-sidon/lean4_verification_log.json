@@ -6,24 +6,24 @@
   "all_clean_axioms": true,
   "certificates": {
     "F2_17_K288": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_17_K288.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F2_17_K288.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 8.75,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288.Sidon_F2_17_K288_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
       "dim": 17,
@@ -40,20 +40,20 @@
       }
     },
     "F3_9_K92": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F3_9_K92_R2.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F3_9_K92_R2.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 42.57,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_is_sidon' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_negative_control_rejects_corrupted' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_is_sidon' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_negative_control_rejects_corrupted' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_is_sidon' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_negative_control_rejects_corrupted' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_is_sidon' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F3_9_K92_R2.Sidon_F3_9_K92_R2_negative_control_rejects_corrupted' depends on axioms: [propext]"
       ],
       "mode": "direct_exhaustive_raw_F3_Sort_by_decide",
       "dim": 9,
@@ -62,20 +62,20 @@
       "margin": 1
     },
     "F2_17_K288_direct": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_17_K288_Direct.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F2_17_K288_Direct.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 19.27,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_is_sidon' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_is_sidon' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_is_sidon' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_is_sidon' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_17_K288_Direct.Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted' depends on axioms: [propext]"
       ],
       "mode": "direct_exhaustive_raw_NatMask_by_decide",
       "dim": 17,
@@ -92,24 +92,24 @@
       }
     },
     "F2_19_K555": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_19_K555.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F2_19_K555.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 13.63,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_19_K555.Sidon_F2_19_K555_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
       "dim": 19,
@@ -126,24 +126,24 @@
       }
     },
     "F2_21_K1078": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_21_K1078.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F2_21_K1078.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 26.92,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_21_K1078.Sidon_F2_21_K1078_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
       "dim": 21,
@@ -160,24 +160,24 @@
       }
     },
     "F2_23_K2119": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_23_K2119.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F2_23_K2119.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 55.01,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_23_K2119.Sidon_F2_23_K2119_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
       "dim": 23,
@@ -194,24 +194,24 @@
       }
     },
     "F2_25_K4188": {
-      "lean_file": "ascension\\additive\\r2\\lean_certs\\Sidon_F2_25_K4188.lean",
+      "lean_file": "nutz\\additive\\r2\\lean_certs\\Sidon_F2_25_K4188.lean",
       "returncode": 0,
       "passed": true,
       "elapsed_s": 119.5,
       "axioms": [
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "clean_axioms_only": true,
       "stdout_tail": [
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_card' does not depend on any axioms",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_gold_apn_and_trace' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_a1_is_sidon_in_complement' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_internal' depends on axioms: [propext]",
-        "'GodelAscension.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_cross_slice' depends on axioms: [propext]"
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_card' does not depend on any axioms",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_gold_apn_and_trace' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_a1_is_sidon_in_complement' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_internal' depends on axioms: [propext]",
+        "'Nutz.Additive.R2.Sidon_F2_25_K4188.Sidon_F2_25_K4188_neg_ctrl_cross_slice' depends on axioms: [propext]"
       ],
       "mode": "exact_2slice_GoldAPN_and_A1_Sort_by_decide",
       "dim": 25,

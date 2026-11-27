@@ -6,7 +6,7 @@
 set_option maxRecDepth 200000
 set_option maxHeartbeats 40000000
 
-namespace GodelAscension.Additive.R2.Sidon_F3_9_K92_R2
+namespace Nutz.Additive.R2.Sidon_F3_9_K92_R2
 
 def dim : Nat := 9
 def revAux : List Nat → List Nat → List Nat
@@ -259,4 +259,4 @@ theorem Sidon_F3_9_K92_R2_negative_control_rejects_corrupted : isExactSidonF3 co
 #print axioms Sidon_F3_9_K92_R2_is_sidon
 #print axioms Sidon_F3_9_K92_R2_negative_control_rejects_corrupted
 
-end GodelAscension.Additive.R2.Sidon_F3_9_K92_R2
+end Nutz.Additive.R2.Sidon_F3_9_K92_R2

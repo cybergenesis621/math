@@ -1,6 +1,6 @@
 {
-  "theorem": "GodelAscension.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_end_to_end",
-  "witness_theorem": "GodelAscension.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_witness20_valid",
+  "theorem": "Nutz.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_end_to_end",
+  "witness_theorem": "Nutz.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_witness20_valid",
   "statement": "\u2200 (C : List (Fin 256)), C.Nodup \u2192 IsBinaryCode8 C 3 \u2192 C.length \u2264 21",
   "zero_IsGramPSD_hypothesis": true,
   "total_pure_init_modules_audited": 29,
@@ -15,6 +15,6 @@
   ],
   "kernel2_lean_stdin_ok": true,
   "kernel2_bad_axioms": [],
-  "kernel2_output": "GodelAscension.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_end_to_end : \u2200 (C : List (Fin 256)),\n  C.Nodup \u2192 GodelAscension.BinaryCode_A2_8_3_Base0.IsBinaryCode8 C 3 \u2192 C.length \u2264 21\n'GodelAscension.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_end_to_end' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nGodelAscension.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_witness20_valid : GodelAscension.BinaryCode_A2_8_3_EndToEnd.witnessCode20.length =\n    20 \u2227\n  GodelAscension.BinaryCode_A2_8_3_EndToEnd.witnessCode20.Nodup \u2227\n    GodelAscension.BinaryCode_A2_8_3_Base0.IsBinaryCode8 GodelAscension.BinaryCode_A2_8_3_EndToEnd.witnessCode20 3\n'GodelAscension.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_witness20_valid' depends on axioms: [propext, Quot.sound]",
+  "kernel2_output": "Nutz.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_end_to_end : \u2200 (C : List (Fin 256)),\n  C.Nodup \u2192 Nutz.BinaryCode_A2_8_3_Base0.IsBinaryCode8 C 3 \u2192 C.length \u2264 21\n'Nutz.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_end_to_end' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nNutz.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_witness20_valid : Nutz.BinaryCode_A2_8_3_EndToEnd.witnessCode20.length =\n    20 \u2227\n  Nutz.BinaryCode_A2_8_3_EndToEnd.witnessCode20.Nodup \u2227\n    Nutz.BinaryCode_A2_8_3_Base0.IsBinaryCode8 Nutz.BinaryCode_A2_8_3_EndToEnd.witnessCode20 3\n'Nutz.BinaryCode_A2_8_3_EndToEnd.binary_A2_8_3_witness20_valid' depends on axioms: [propext, Quot.sound]",
   "dual_kernel_pass": true
 }

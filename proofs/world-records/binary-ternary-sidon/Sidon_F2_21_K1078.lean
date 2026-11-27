@@ -7,7 +7,7 @@
 set_option maxRecDepth 400000
 set_option maxHeartbeats 160000000
 
-namespace GodelAscension.Additive.R2.Sidon_F2_21_K1078
+namespace Nutz.Additive.R2.Sidon_F2_21_K1078
 
 def m : Nat := 10
 def q : Nat := 1024
@@ -202,4 +202,4 @@ theorem Sidon_F2_21_K1078_neg_ctrl_cross_slice :
 #print axioms Sidon_F2_21_K1078_neg_ctrl_internal
 #print axioms Sidon_F2_21_K1078_neg_ctrl_cross_slice
 
-end GodelAscension.Additive.R2.Sidon_F2_21_K1078
+end Nutz.Additive.R2.Sidon_F2_21_K1078

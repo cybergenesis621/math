@@ -7,7 +7,7 @@
 set_option maxRecDepth 400000
 set_option maxHeartbeats 120000000
 
-namespace GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct
+namespace Nutz.Additive.R2.Sidon_F2_17_K288_Direct
 
 def dim : Nat := 17
 def limitVal : Nat := 131072
@@ -105,4 +105,4 @@ theorem Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted :
 #print axioms Sidon_F2_17_K288_Direct_is_sidon
 #print axioms Sidon_F2_17_K288_Direct_negative_control_rejects_corrupted
 
-end GodelAscension.Additive.R2.Sidon_F2_17_K288_Direct
+end Nutz.Additive.R2.Sidon_F2_17_K288_Direct

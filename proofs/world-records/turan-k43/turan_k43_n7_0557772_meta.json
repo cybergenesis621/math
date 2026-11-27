@@ -139,8 +139,8 @@
     "30": 68,
     "31": 18
   },
-  "cert_path": "ascension\\turan_k43\\history\\certs\\turan_k43_n7_world_record_h1_world_record_v9.json",
+  "cert_path": "nutz\\turan_k43\\history\\certs\\turan_k43_n7_world_record_h1_world_record_v9.json",
   "cert_sha256": "83e15131698491e2cf1f3699d227fc78077758eaa005f6fe5fff075769b579e9",
-  "dump_f7_path": "ascension\\turan_k43\\history\\cache\\exact_f7_h1_world_record_v9.bin",
+  "dump_f7_path": "nutz\\turan_k43\\history\\cache\\exact_f7_h1_world_record_v9.bin",
   "cert_total_elapsed_sec": 11.037482699990505
 }

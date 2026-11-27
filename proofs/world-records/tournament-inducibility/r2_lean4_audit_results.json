@@ -1,14 +1,14 @@
 [
   {
     "name": "5-Vertex Strong Tournament T5[4] N=6 Exact-Rational LDL^T Bound (<= 0.06250462, G=34)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6",
     "exact_bound_str": "7500553901293/120000000000000",
     "G": 34,
     "num_blocks": 7,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.lean",
     "lean_kb": 73.72,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.json",
     "compile_sec": 7.29,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 277,
@@ -20,20 +20,20 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.tourn5_t4_1over16_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.tourn5_t4_1over16_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.tourn5_t4_1over16_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T4_OneSixteenth_N6.tourn5_t4_1over16_bound"
     ]
   },
   {
     "name": "5-Vertex Strong Tournament T5[5] Inducibility <= 5/16 EXACT (N=6 Reversal-Quotiented, G=34)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6",
     "exact_bound_str": "5/16",
     "G": 34,
     "num_blocks": 7,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.lean",
     "lean_kb": 193.97,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.json",
     "compile_sec": 7.38,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 278,
@@ -45,20 +45,20 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.tourn5_t5_5over16_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.tourn5_t5_5over16_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.tourn5_t5_5over16_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T5_FiveSixteenths_N6.tourn5_t5_5over16_bound"
     ]
   },
   {
     "name": "Regular 5-Vertex Tournament R_5 N=6 Exact-Rational LDL^T Bound (<= 0.06251329, G=34)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6",
+    "module": "Nutz.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6",
     "exact_bound_str": "12502657048127/200000000000000",
     "G": 34,
     "num_blocks": 7,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.lean",
     "lean_kb": 72.95,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.json",
     "compile_sec": 7.48,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 281,
@@ -70,20 +70,20 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.tourn5_r5_1over16_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.tourn5_r5_1over16_bound"
+      "Nutz.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.tourn5_r5_1over16_slack",
+      "Nutz.FlagSDP_R2_Tourn5_R5_OneSixteenth_N6.tourn5_r5_1over16_bound"
     ]
   },
   {
     "name": "5-Vertex Strong Tournament T5[9] Inducibility <= 15/128 EXACT (N=6 Reversal-Quotiented, G=34)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T9_15over128_N6",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T9_15over128_N6",
     "exact_bound_str": "15/128",
     "G": 34,
     "num_blocks": 7,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T9_15over128_N6.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T9_15over128_N6.lean",
     "lean_kb": 368.37,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T9_15over128_N6.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T9_15over128_N6.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T9_15over128_N6.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T9_15over128_N6.json",
     "compile_sec": 8.17,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 267,
@@ -95,20 +95,20 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T9_15over128_N6.tourn5_t9_15over128_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T9_15over128_N6.tourn5_t9_15over128_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T9_15over128_N6.tourn5_t9_15over128_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T9_15over128_N6.tourn5_t9_15over128_bound"
     ]
   },
   {
     "name": "5-Vertex Strong Tournament T5[11] N=6 Exact-Rational LDL^T Bound (<= 0.37511750, G=34)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6",
     "exact_bound_str": "450141001204061/1200000000000000",
     "G": 34,
     "num_blocks": 7,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.lean",
     "lean_kb": 72.92,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.json",
     "compile_sec": 7.4,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 304,
@@ -120,20 +120,20 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.tourn5_t11_3over8_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.tourn5_t11_3over8_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.tourn5_t11_3over8_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T11_ThreeEighths_N6.tourn5_t11_3over8_bound"
     ]
   },
   {
     "name": "3-Uniform Hypergraph K_4^{3-} N=6 Exact-Rational LDL^T Bound (<= 0.297868, G=106)",
-    "module": "GodelAscension.FlagSDP_R2_K4Minus3Graph_N6",
+    "module": "Nutz.FlagSDP_R2_K4Minus3Graph_N6",
     "exact_bound_str": "2792508594871/9375000000000",
     "G": 106,
     "num_blocks": 8,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_K4Minus3Graph_N6.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_K4Minus3Graph_N6.lean",
     "lean_kb": 163.53,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_K4Minus3Graph_N6.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_K4Minus3Graph_N6.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_K4Minus3Graph_N6.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_K4Minus3Graph_N6.json",
     "compile_sec": 28.37,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 357,
@@ -145,21 +145,21 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_K4Minus3Graph_N6.k4minus_n6_ub_slack",
-      "GodelAscension.FlagSDP_R2_K4Minus3Graph_N6.k4minus_n6_ub_bound"
+      "Nutz.FlagSDP_R2_K4Minus3Graph_N6.k4minus_n6_ub_slack",
+      "Nutz.FlagSDP_R2_K4Minus3Graph_N6.k4minus_n6_ub_bound"
     ]
   },
   {
     "name": "CPS-2019 Open 6th Strong 5-Tournament T5[10] N=7 Unconditional Plain Flag-Algebra Bound (<= 0.15001008, G=272)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T10_N7_Uncond",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T10_N7_Uncond",
     "modular_submodules": 32,
     "exact_bound_str": "3780253969875231541573/25200000000000000000000",
     "G": 272,
     "num_blocks": 24,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T10_N7_Uncond.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T10_N7_Uncond.lean",
     "lean_kb": 1716.35,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T10_N7_Uncond.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T10_N7_Uncond.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T10_N7_Uncond.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T10_N7_Uncond.json",
     "compile_sec": 249.96,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 18,
@@ -171,21 +171,21 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T10_N7_Uncond.tourn5_t10_n7_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T10_N7_Uncond.tourn5_t10_n7_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T10_N7_Uncond.tourn5_t10_n7_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T10_N7_Uncond.tourn5_t10_n7_bound"
     ]
   },
   {
     "name": "Unpublished Non-Strong 5-Tournament T5[2] (src->C3->snk) N=7 Unconditional Plain Flag-Algebra Bound (<= 0.09208581, G=272)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T2_N7_Uncond",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T2_N7_Uncond",
     "modular_submodules": 32,
     "exact_bound_str": "690643551336678859/7500000000000000000",
     "G": 272,
     "num_blocks": 24,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T2_N7_Uncond.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T2_N7_Uncond.lean",
     "lean_kb": 1694.29,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T2_N7_Uncond.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T2_N7_Uncond.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T2_N7_Uncond.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T2_N7_Uncond.json",
     "compile_sec": 241.01,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 18,
@@ -197,21 +197,21 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T2_N7_Uncond.tourn5_t2_n7_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T2_N7_Uncond.tourn5_t2_n7_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T2_N7_Uncond.tourn5_t2_n7_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T2_N7_Uncond.tourn5_t2_n7_bound"
     ]
   },
   {
     "name": "Unpublished Non-Strong 5-Tournament T5[1]/T5[7] (TT2->C3) N=7 Unconditional Plain Bound (<= 0.12937730, G=456)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T1_N7_Uncond",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T1_N7_Uncond",
     "modular_submodules": 96,
     "exact_bound_str": "163015399029669893012779/1260000000000000000000000",
     "G": 456,
     "num_blocks": 15,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T1_N7_Uncond.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T1_N7_Uncond.lean",
     "lean_kb": 2468.4,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T1_N7_Uncond.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T1_N7_Uncond.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T1_N7_Uncond.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T1_N7_Uncond.json",
     "compile_sec": 808.02,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 26,
@@ -223,21 +223,21 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T1_N7_Uncond.tourn5_t1_n7_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T1_N7_Uncond.tourn5_t1_n7_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T1_N7_Uncond.tourn5_t1_n7_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T1_N7_Uncond.tourn5_t1_n7_bound"
     ]
   },
   {
     "name": "Unpublished Non-Strong 5-Tournament T5[3]/T5[8] (src->ST4) N=7 Unconditional Plain Bound (<= 0.20578811, G=456)",
-    "module": "GodelAscension.FlagSDP_R2_Tourn5_T3_N7_Uncond",
+    "module": "Nutz.FlagSDP_R2_Tourn5_T3_N7_Uncond",
     "modular_submodules": 96,
     "exact_bound_str": "10289405290208346295421/50000000000000000000000",
     "G": 456,
     "num_blocks": 15,
-    "lean_path": "ascension\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T3_N7_Uncond.lean",
+    "lean_path": "nutz\\flag_sdp\\r2\\lean_certs\\FlagSDP_R2_Tourn5_T3_N7_Uncond.lean",
     "lean_kb": 2477.16,
-    "olean_path": "fmm_lib\\active\\GodelAscension\\FlagSDP_R2_Tourn5_T3_N7_Uncond.olean",
-    "corekernel_json_path": "ascension\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T3_N7_Uncond.json",
+    "olean_path": "fmm_lib\\active\\Nutz\\FlagSDP_R2_Tourn5_T3_N7_Uncond.olean",
+    "corekernel_json_path": "nutz\\flag_sdp\\r2\\corekernel_json\\FlagSDP_R2_Tourn5_T3_N7_Uncond.json",
     "compile_sec": 769.88,
     "kernel1_cpp_replay_ok": true,
     "kernel1_replayed_constants": 26,
@@ -249,8 +249,8 @@
     "kernel2_lean_stdin_ok": true,
     "kernel2_bad_axioms": [],
     "expected_theorems": [
-      "GodelAscension.FlagSDP_R2_Tourn5_T3_N7_Uncond.tourn5_t3_n7_slack",
-      "GodelAscension.FlagSDP_R2_Tourn5_T3_N7_Uncond.tourn5_t3_n7_bound"
+      "Nutz.FlagSDP_R2_Tourn5_T3_N7_Uncond.tourn5_t3_n7_slack",
+      "Nutz.FlagSDP_R2_Tourn5_T3_N7_Uncond.tourn5_t3_n7_bound"
     ]
   }
 ]
