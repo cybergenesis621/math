@@ -6,6 +6,8 @@ authors:
   - name: "cybergenesis621"
     alias: "cybergenesis621"
 repository-code: "https://github.com/cybergenesis621/math"
+doi: "10.5281/zenodo.24609497"
+version: "1.1"
 date-released: "2026-11-27"
 license: Apache-2.0
 keywords:

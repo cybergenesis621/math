@@ -1,6 +1,7 @@
 # math (`nütz` / `@cybergenesis621`)
 
 [![Verify Lean 4 Proofs & Certificates](https://github.com/cybergenesis621/math/actions/workflows/verify.yml/badge.svg)](https://github.com/cybergenesis621/math/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24609497.svg)](https://doi.org/10.5281/zenodo.24609497)
 
 Formally verified Lean 4 proofs, zero-table exact integer certificates, mathematical notes, and standalone verifiers produced with **nütz** under [`@cybergenesis621`](https://github.com/cybergenesis621).
 
@@ -94,4 +95,4 @@ Because every proof is checked independently by Lean 4's trusted kernel (and re-
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff).
+Archived permanently on Zenodo under DOI **[`10.5281/zenodo.24609497`](https://doi.org/10.5281/zenodo.24609497)** — see [`CITATION.cff`](CITATION.cff) for structured citation metadata.
