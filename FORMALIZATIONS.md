@@ -1,6 +1,6 @@
 # Supporting Formalizations, Optimization Records & Structural Reductions
 
-This catalog collects the supporting Lean 4 formalizations, secondary optimization bounds, reduced-round cryptographic verifications, open-conjecture resolutions, and structural reductions accompanying the [6 flagship results in `README.md`](README.md).
+This catalog collects the supporting Lean 4 formalizations, secondary optimization bounds, reduced-round cryptographic verifications, open-conjecture resolutions, and structural reductions accompanying the [7 flagship results in `README.md`](README.md).
 
 Every Lean 4 file listed below compiles with **zero `sorry`**, **zero `admit`**, **zero `native_decide`**, and **standard Lean axioms only** (verified by `python3 verify/lean_hygiene_audit.py --root .` in GitHub Actions CI).
 

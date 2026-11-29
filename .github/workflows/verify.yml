@@ -100,6 +100,24 @@ jobs:
             --theorem Nutz.Cayley_AC_6_3_EndToEnd.cayley_AC_6_3_witness23_valid \
             --jobs 4 --threads 1 --memory 4096
 
+  lean-erdos128:
+    name: "Lean 4.33.1 Erdos #128 beta(G) <= 329/12500 (39/39 Modules)"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean 4.33.1 (zero Mathlib)
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.33.1
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Compile & Audit all 39 Pure-Init Modules for Erdos #128 (329/12500 < 27/1024)
+        run: |
+          python3 verify/compile_dag.py \
+            --src-root proofs/world-records/erdos128-triangle-free/lean \
+            --root-module NutzV9_Erdos128_Kernel \
+            --theorem NutzV9.Erdos128.erdos128_nutz_v9_bound \
+            --theorem NutzV9.Erdos128.beats_razborov_27_1024 \
+            --jobs 4 --threads 1 --memory 4096
+
   lean-f3-rank333-ge20:
     name: Lean 4.33.1 R_{F_3}(<3,3,3>) >= 20 (175/175 Modules)
     runs-on: ubuntu-latest
